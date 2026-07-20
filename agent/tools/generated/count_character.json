@@ -1,0 +1,20 @@
+{
+  "name": "count_character",
+  "description": "Count occurrences of a character in a string",
+  "version": 2,
+  "parameters": {
+    "text": {
+      "type": "string",
+      "description": "The text to search in"
+    },
+    "char": {
+      "type": "string",
+      "description": "The character to count"
+    }
+  },
+  "examples": [
+    "count_character azerbaijan a -> 3"
+  ],
+  "createdAt": "2025-12-17T17:18:54.787Z",
+  "updatedAt": "2025-12-17T17:18:54.787Z"
+}

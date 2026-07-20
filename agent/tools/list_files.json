@@ -1,0 +1,11 @@
+{
+  "name": "list_files",
+  "description": "List files and directories in the given path. Quote paths with spaces using double quotes.",
+  "platform": "shell",
+  "usage": "ls -la {path}",
+  "examples": [
+    "ls -la .",
+    "ls -la src/",
+    "ls -la \"/path/with spaces\""
+  ]
+}

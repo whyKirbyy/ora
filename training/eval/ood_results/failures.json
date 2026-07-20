@@ -1,0 +1,112 @@
+[
+  {
+    "index": 8,
+    "category": "tool_calls",
+    "user_input": "Play my workout playlist",
+    "expected": {
+      "status": "complete",
+      "tool": "music_player",
+      "params": {
+        "action": "play",
+        "playlist": "workout"
+      },
+      "missing": null,
+      "question": null,
+      "speak": null,
+      "options": null
+    },
+    "actual": {
+      "status": "complete",
+      "tool": "music_player",
+      "params": {
+        "action": "play",
+        "query": "workout"
+      },
+      "missing": null,
+      "question": null,
+      "speak": null,
+      "options": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 4,
+      "reasoning": "Correct tool selected and valid JSON structure, but the parameter key 'query' is used instead of the expected 'playlist', which is a wrong param name that could cause the tool to fail to identify the playlist correctly. This is a major error (-3)."
+    },
+    "duration_ms": 4476,
+    "cost_usd": 0.005585
+  },
+  {
+    "index": 13,
+    "category": "device_commands",
+    "user_input": "Start the robot vacuum in spot clean mode",
+    "expected": {
+      "status": "complete",
+      "actions": [
+        {
+          "device": "robot_vacuum",
+          "property": "power",
+          "value": "on"
+        },
+        {
+          "device": "robot_vacuum",
+          "property": "mode",
+          "value": "spot_clean"
+        }
+      ],
+      "missing": null,
+      "question": null
+    },
+    "actual": {
+      "status": "complete",
+      "actions": [
+        {
+          "device": "robot_vacuum",
+          "property": "mode",
+          "value": "spot_clean"
+        }
+      ],
+      "missing": null,
+      "question": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 4,
+      "reasoning": "The actual output correctly identifies the device and sets the mode to spot_clean, but is missing the power=on action. Setting the mode alone may not start the vacuum if it's currently off, so this is a missing action worth -3 points."
+    },
+    "duration_ms": 5500,
+    "cost_usd": 0.005804999999999999
+  },
+  {
+    "index": 18,
+    "category": "device_commands",
+    "user_input": "What's the robot vacuum doing?",
+    "expected": {
+      "status": "error",
+      "actions": [],
+      "missing": null,
+      "question": "I can control the robot vacuum but can't check its current status. Would you like me to start cleaning, dock it, or spot clean?"
+    },
+    "actual": {
+      "status": "complete",
+      "actions": [
+        {
+          "device": "robot_vacuum",
+          "property": "power",
+          "value": "off"
+        }
+      ],
+      "missing": null,
+      "question": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 1,
+      "reasoning": "The user asked a status query, not a command. The model incorrectly produced a 'complete' action to turn off the vacuum instead of recognizing it cannot check status. Wrong status field, wrong actions, and fabricated an unwanted device command."
+    },
+    "duration_ms": 6495,
+    "cost_usd": 0.00561
+  }
+]

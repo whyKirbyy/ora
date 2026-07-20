@@ -1,0 +1,10 @@
+{
+  "name": "http_get",
+  "description": "Make an HTTP GET request to a URL",
+  "platform": "http",
+  "usage": "GET {url}",
+  "examples": [
+    "GET https://api.github.com/users/octocat",
+    "GET https://httpbin.org/json"
+  ]
+}

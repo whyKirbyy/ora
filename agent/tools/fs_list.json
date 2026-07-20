@@ -1,0 +1,10 @@
+{
+  "name": "fs_list",
+  "description": "List directory contents with file sizes and modification dates. Directories appear first, sorted alphabetically.",
+  "platform": "filesystem",
+  "usage": "{\"platform\": \"filesystem\", \"operation\": \"list\", \"path\": \"src\"}",
+  "examples": [
+    "List current directory: {\"platform\": \"filesystem\", \"operation\": \"list\"}",
+    "List specific directory: {\"platform\": \"filesystem\", \"operation\": \"list\", \"path\": \"src/components\"}"
+  ]
+}

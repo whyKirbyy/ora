@@ -1,0 +1,150 @@
+# MLX-LM DoRA Fine-Tuning Configuration for Ora (v5)
+# ====================================================
+# Qwen 2.5 3B Instruct — QDoRA on Apple Silicon M3 Pro 18GB
+#
+# v5 changes (DoRA + expanded target layers):
+# - Switched from LoRA to DoRA (Weight-Decomposed Low-Rank Adaptation).
+#   DoRA decomposes pre-trained weights into magnitude and direction,
+#   applying LoRA only to the directional component. This matches
+#   full fine-tuning's learning pattern more closely, yielding better
+#   performance at the same rank. Supported via mlx-lm 0.31.1's
+#   --fine-tune-type=dora / fine_tune_type: dora.
+# - Target layers unchanged (all 7 linear projections were already
+#   covered in v4): q_proj, k_proj, v_proj, o_proj, gate_proj,
+#   up_proj, down_proj. This targets every QuantizedLinear in each
+#   transformer block.
+# - Rank kept at 8 — DoRA extracts more capacity from the same rank.
+# - iters/lr_schedule kept from v4 (will update after data generation).
+# - All other hyperparameters unchanged from v4.
+#
+# v4 changes (targeted data generation from failure analysis + 6-reviewer fixes):
+# - Dataset expanded from 3,596 to 3,961 train examples (+365 targeted)
+# - 22 overlapping examples replaced with corrected v4 versions
+# - New categories: timer/alarm contrastive, cancel_all, tool_help disambiguation,
+#   R-Tuning IDK, trigger_scene (with edge cases), multi-device composition,
+#   novel tools/devices, tool boundary negatives, adversarial rejection
+# - Safety: unlock/garage/oven now require needs_confirmation
+# - Scene field added to device schema (with null for non-scene)
+# - iters updated: ceil(3961/4) * 2 = 1982
+# - lr_schedule decay_steps updated: 1982 - 50 = 1932
+#
+# v3 changes (10-agent research synthesis):
+# - r=8, scale=2.0, dropout=0.05, min_lr=1e-5, NEFTune DISABLED
+#
+# Kept from v2:
+# - adamw with weight_decay=0.01
+# - 2 epochs, lr 1e-4, batch 4, grad_accum 2
+# - max_seq_length 1024, grad_checkpoint true
+
+# Model — use 4-bit quantized for QDoRA
+model: "mlx-community/Qwen2.5-3B-Instruct-4bit"
+
+# Training mode
+# NOTE: train is set to false here because fine_tune.py always passes --train
+# explicitly on the CLI. Setting train:true in config would override --eval-only
+# mode since mlx_lm.lora's argparse defaults to None for store_true args,
+# and config values fill in None defaults.
+train: false
+fine_tune_type: dora
+
+# Data directory (must contain train.jsonl and valid.jsonl)
+data: "/Users/tim/Desktop/q46/assistant/training/final/mlx"
+
+# Random seed
+seed: 42
+
+# Number of layers to apply DoRA to (from the end of the model)
+# 16 is default, covering most attention layers in a 3B model
+num_layers: 16
+
+# Batch size — keep small to fit in 18GB
+# Effective batch = batch_size * grad_accumulation_steps = 4 * 2 = 8
+# Research: effective batch >16 hurts with small datasets
+# NOTE: DoRA adds magnitude vectors per layer — slightly more memory than LoRA.
+# Monitor memory; reduce batch_size to 2 if OOM.
+batch_size: 4
+grad_accumulation_steps: 2
+
+# Training iterations — calculated from dataset: 5314 train examples
+# Formula: ceil(train_examples / batch_size) * num_epochs
+# 5314 / 4 = 1329 steps/epoch × 2 epochs = 2658 iters
+iters: 2658
+
+# Validation
+val_batches: -1  # use entire validation set
+steps_per_eval: 50  # evaluate every 50 steps
+
+# Logging
+steps_per_report: 10  # report loss every 10 steps
+
+# Learning rate — halved from v1 to reduce overfitting
+learning_rate: 1e-4
+
+# Optimizer — AdamW with weight decay for regularization
+optimizer: adamw
+optimizer_config:
+  adamw:
+    weight_decay: 0.01
+
+# Checkpointing
+save_every: 50  # save adapter every 50 steps
+adapter_path: "/Users/tim/Desktop/q46/assistant/training/adapters"
+
+# Maximum sequence length
+# Data maxes at ~820 tokens after condensed prompts. 1024 gives 25% headroom
+# and saves ~60% memory vs 2048. At inference, Ora uses num_ctx=2048 via Ollama.
+max_seq_length: 1024
+
+# Gradient checkpointing — saves ~50% activation memory, ~25% slower.
+# Worth it on 18GB for training stability.
+grad_checkpoint: true
+
+# Test after training
+test: false
+
+# DoRA hyperparameters (same structure as lora_parameters)
+# v5: Using DoRA with same rank/scale/dropout as v4 LoRA.
+# Rank 8 — DoRA's magnitude-direction decomposition extracts more capacity
+# from the same rank, so no increase needed.
+# Scale 2.0 — standard alpha=2*rank=16, scale=alpha/rank=2.0.
+# Dropout 0.05 — kept conservative; DoRA's magnitude component provides
+# additional implicit regularization.
+# Keys: ALL 7 linear projections in each transformer block.
+#   Attention: q_proj, k_proj, v_proj, o_proj (QuantizedLinear)
+#   MLP/FFN:   gate_proj, up_proj, down_proj (QuantizedLinear)
+lora_parameters:
+  keys:
+    - "self_attn.q_proj"
+    - "self_attn.k_proj"
+    - "self_attn.v_proj"
+    - "self_attn.o_proj"
+    - "mlp.gate_proj"
+    - "mlp.up_proj"
+    - "mlp.down_proj"
+  rank: 8
+  scale: 2.0
+  dropout: 0.05
+
+# Learning rate schedule: cosine decay with ~2.5% warmup
+# NOTE: mlx-lm's join_schedules uses absolute step counts. The cosine_decay
+# starts counting from step 0, so arguments[1] should be total_iters minus
+# warmup to get the full cosine curve after warmup ends.
+# With 50-step warmup and 2658 total iters: 2658 - 50 = 2608 decay steps.
+# v3: min LR raised from 1e-7 to 1e-5 (= 0.1 * peak_lr). Research shows 1e-7
+# effectively wastes the last ~30% of training as the model barely learns.
+lr_schedule:
+  name: cosine_decay
+  warmup: 50  # ~1.9% of 2658 iters
+  warmup_init: 1e-6
+  arguments: [1e-4, 2608, 1e-5]  # [peak_lr, decay_steps, final_lr]
+
+# Mask the prompt (train on completions only)
+# NOTE: This is a CLI flag, not a config option. Must be passed as --mask-prompt
+# when invoking mlx_lm.lora. We document it here for reference.
+# mask_prompt: true
+
+# NEFTune (Noisy Embedding Fine-Tuning)
+# DISABLED in v3 — research shows NEFTune increases verbosity and hallucinated
+# fields in structured JSON output. Use --no-neftune flag when running fine_tune.py.
+# The patch remains available in scripts/neftune_patch.py for future experiments.
+# neftune_alpha: disabled

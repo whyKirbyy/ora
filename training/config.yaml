@@ -1,0 +1,151 @@
+# Training Data Generation Config
+# ================================
+# API key is loaded from ZHIPU_API_KEY environment variable — NOT stored here.
+
+api:
+  base_url: "https://api.z.ai/api/coding/paas/v4"
+  model: "glm-4.7"
+  # Rate limiting — GLM-4.7 coding plan allows max 2 concurrent requests.
+  # Keep requests strictly sequential with generous delays.
+  requests_per_minute: 6
+  delay_between_requests: 10.0  # seconds — generous to avoid 429s
+
+generation:
+  batch_size: 20  # examples per API call
+  temperature: 0.8  # higher = more diverse examples
+  # NOTE: max_tokens is the GLM-4.7 generation budget per API call (entire batch),
+  # NOT the per-example limit. Ora's actual inference limits are in inference_limits below.
+  max_tokens: 8192
+
+# Ora's real num_predict limits per code path (from planner.py)
+# These will be used by prepare.py when formatting final ChatML training data.
+inference_limits:
+  tool_call: 200       # planner.py:2307
+  device_command: 256   # planner.py:2707
+  conversation: 512     # planner.py:1983
+  intent_detection: 100 # planner.py:2610
+
+# Paths (relative to this config file)
+paths:
+  seeds: "seeds"
+  generated: "generated"
+  verified: "verified"
+  rejected: "rejected"
+  final: "final"
+  # Ora backend prompts (used as system prompts in training data)
+  ora_prompts: "../ora/backend/prompts"
+  ora_devices: "../ora/backend/prompts/devices.txt"
+  ora_actions: "../ora/backend/prompts/actions.txt"
+  ora_tool_system: "../ora/backend/prompts/tool_system.txt"
+  ora_agentic_system: "../ora/backend/prompts/agentic_system.txt"
+  ora_conversation_system: "../ora/backend/prompts/conversation_system.txt"
+
+# Validation rules (used by verify.py)
+validation:
+  # Valid tool names (must match ToolRegistry)
+  valid_tools:
+    - calculator
+    - timer
+    - alarm
+    - unit_converter
+    - list_timers
+    - list_alarms
+    - cancel_scheduled
+    - tool_help
+
+  # Valid action names (must match actions.txt)
+  valid_actions:
+    - set_device
+    - query_device
+    - create_automation
+    - respond
+
+  # Valid status values
+  valid_statuses:
+    - complete
+    - needs_info
+    - needs_confirmation
+    - error
+
+  # Valid devices (loaded from devices.txt, but listed here as fallback)
+  valid_devices:
+    - living_room_lights
+    - bedroom_lights
+    - kitchen_lights
+    - bathroom_lights
+    - hallway_lights
+    - living_room_fan
+    - bedroom_fan
+    - kitchen_fan
+    - thermostat
+    - living_room_ac
+    - bedroom_ac
+    - tv
+    - speakers
+    - front_door_lock
+    - garage_door
+    - fridge
+    - oven
+    - coffee_maker
+
+  # Valid properties per device type
+  device_properties:
+    lights:
+      devices: [living_room_lights, bedroom_lights, kitchen_lights, bathroom_lights, hallway_lights]
+      properties:
+        power: ["on", "off"]
+        brightness: {"min": 0, "max": 100}
+        color: "any"  # only living_room_lights and bedroom_lights
+    fans:
+      devices: [living_room_fan, bedroom_fan, kitchen_fan]
+      properties:
+        power: ["on", "off"]
+        speed: {"min": 1, "max": 5}
+    climate:
+      devices: [thermostat, living_room_ac, bedroom_ac]
+      properties:
+        power: ["on", "off"]
+        temperature: {"min": 16, "max": 30}
+        mode: ["heat", "cool", "auto", "off", "fan"]
+    entertainment:
+      devices: [tv, speakers]
+      properties:
+        power: ["on", "off"]
+        volume: {"min": 0, "max": 100}
+        input: ["hdmi1", "hdmi2", "tv", "usb"]
+    security:
+      devices: [front_door_lock, garage_door]
+      properties:
+        state: ["lock", "unlock", "open", "close"]
+    appliances:
+      devices: [fridge, oven, coffee_maker]
+      properties:
+        power: ["on", "off"]
+        temperature: {"min": 1, "max": 250}
+
+  # Required params per tool (when status=complete)
+  tool_params:
+    calculator:
+      required: [expression]
+      optional: []
+    timer:
+      required: [duration]
+      optional: [label]
+    alarm:
+      required: [time]
+      optional: [label]
+    unit_converter:
+      required: [value, from_unit, to_unit]
+      optional: []
+    list_timers:
+      required: []
+      optional: [label_filter]
+    list_alarms:
+      required: []
+      optional: [date_filter]
+    cancel_scheduled:
+      required: [target_type]
+      optional: [label, cancel_all]
+    tool_help:
+      required: []
+      optional: [specific_tool]

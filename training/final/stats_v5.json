@@ -1,0 +1,37 @@
+{
+  "version": "v5",
+  "v4_base_train": 4020,
+  "dolly_removed_original": 194,
+  "dolly_removed_remaining": 397,
+  "dolly_removed_total": 591,
+  "conversation_trimmed": 3,
+  "new_data_added": {
+    "adversarial": 250,
+    "scenes": 200,
+    "refusal": 200,
+    "response_diversity": 163,
+    "cross_prompt_refusal": 60
+  },
+  "augmented_data_added": {
+    "function_masked": 799,
+    "disfluent": 958
+  },
+  "dedup_removed_train": 307,
+  "dedup_removed_val": 3,
+  "val_train_leak_removed": 40,
+  "final_train": 5664,
+  "final_val": 424,
+  "final_total": 6088,
+  "train_categories": {
+    "device_commands": 1690,
+    "tool_calls": 2686,
+    "conversation": 1109,
+    "scene": 179
+  },
+  "val_categories": {
+    "conversation": 94,
+    "tool_calls": 198,
+    "device_commands": 117,
+    "scene": 15
+  }
+}

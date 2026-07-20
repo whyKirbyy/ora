@@ -1,0 +1,11 @@
+{
+  "name": "fs_grep",
+  "description": "Search file contents using regex patterns. Returns matching lines with file paths and line numbers. Use 'include' to filter which files to search.",
+  "platform": "filesystem",
+  "usage": "{\"platform\": \"filesystem\", \"operation\": \"grep\", \"pattern\": \"regex pattern\", \"include\": \"*.ts\", \"path\": \"src\"}",
+  "examples": [
+    "Find TODO comments: {\"platform\": \"filesystem\", \"operation\": \"grep\", \"pattern\": \"TODO|FIXME\", \"include\": \"*.ts\"}",
+    "Find function definitions: {\"platform\": \"filesystem\", \"operation\": \"grep\", \"pattern\": \"function\\\\s+\\\\w+\", \"include\": \"*.js\"}",
+    "Search for imports: {\"platform\": \"filesystem\", \"operation\": \"grep\", \"pattern\": \"import.*from\", \"path\": \"src\"}"
+  ]
+}

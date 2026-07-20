@@ -1,0 +1,115 @@
+# MLX-LM LoRA Fine-Tuning Configuration for Ora (v5)
+# ====================================================
+# Qwen 2.5 3B Instruct — QLoRA on Apple Silicon M3 Pro 18GB
+#
+# v5 changes:
+# - Reverted from DoRA back to LoRA. DoRA requires dequantizing every weight
+#   matrix during forward pass (_dequantized_weight()), and mx.compile
+#   pre-allocates all 196 dequantized matrices simultaneously — peak 17.2 GB,
+#   exceeding the 13.5 GB memory cap. LoRA never touches full weight matrices.
+#   See: mlx-lm#828, mlx-lm#664.
+# - Expanded from 16 to 28 layers (78% of Qwen's 36 layers, up from 44%).
+#   This is a bigger quality improvement than DoRA could provide at 16 layers.
+# - v5 dataset: 5,664 train + 424 val = 6,088 total (up from 4,399 in v4)
+#   New data: 250 adversarial, 200 scenes, 200 refusals, 799 function-masked,
+#   1063 disfluent, 163 response diversity, 60 cross-prompt refusals.
+#   Removed: 591 Dolly factual QA (conflicts with refusal training).
+#   Fixed: safety instructions in all prompts, device prompt examples added.
+# - max_seq_length raised to 1200 (25 examples exceeded 1024).
+# - Warmup raised to 100 steps (3.5%, per Goyal et al. 2017).
+# - All other hyperparameters unchanged from v4.
+#
+# v4: targeted data, needs_confirmation, scene field, 1982 iters
+# v3: r=8, scale=2.0, dropout=0.05, min_lr=1e-5, NEFTune DISABLED
+# v2: adamw weight_decay=0.01, 2 epochs, lr 1e-4, batch 4, grad_accum 2
+
+# Model — 4-bit quantized for QLoRA
+model: "mlx-community/Qwen2.5-3B-Instruct-4bit"
+
+# Training mode
+train: false
+fine_tune_type: lora
+
+# Data directory
+data: "/Users/tim/Desktop/q46/assistant/training/final/mlx"
+
+# Random seed
+seed: 42
+
+# Number of layers to adapt (from the end of the model)
+# Qwen 2.5 3B has 36 transformer layers. v4 used 16 (44%).
+# 28 layers adapts 78% — the top 28 layers closest to output.
+# Early layers (0-7) handle low-level token representations that need
+# less task-specific adaptation. LoRA at 28 layers fits easily in 18GB
+# (v4 peak was 7.6 GB at 16 layers).
+num_layers: 28
+
+# Batch size — proven stable at batch_size=4 in v3/v4 (peak 7.6 GB).
+# Effective batch = 4 * 2 = 8. Research: effective batch >16 hurts with
+# small datasets.
+batch_size: 4
+grad_accumulation_steps: 2
+
+# Training iterations — 5664 train examples, 2 epochs
+# ceil(5664 / 4) * 2 = 1416 * 2 = 2832 iters
+iters: 2832
+
+# Validation
+val_batches: -1  # use entire validation set (424 examples)
+steps_per_eval: 50  # evaluate every 50 steps
+
+# Logging
+steps_per_report: 10
+
+# Learning rate
+learning_rate: 1e-4
+
+# Optimizer
+optimizer: adamw
+optimizer_config:
+  adamw:
+    weight_decay: 0.01
+
+# Checkpointing
+save_every: 50  # save adapter every 50 steps
+adapter_path: "/Users/tim/Desktop/q46/assistant/training/adapters"
+
+# Maximum sequence length
+# v5 review found 25 examples exceed 1024 tokens (max ~1268).
+# 1200 covers most; a few will still truncate but these are edge cases.
+max_seq_length: 1200
+
+# Gradient checkpointing — saves ~50% activation memory
+grad_checkpoint: true
+
+# Test after training
+test: false
+
+# LoRA hyperparameters
+# Rank 8 — proven effective in v3/v4 (84.7% Claude judge pass rate).
+# Scale 2.0 — standard alpha=2*rank=16, scale=alpha/rank=2.0.
+# Dropout 0.05 — conservative regularization.
+# Keys: all 7 linear projections in each transformer block.
+lora_parameters:
+  keys:
+    - "self_attn.q_proj"
+    - "self_attn.k_proj"
+    - "self_attn.v_proj"
+    - "self_attn.o_proj"
+    - "mlp.gate_proj"
+    - "mlp.up_proj"
+    - "mlp.down_proj"
+  rank: 8
+  scale: 2.0
+  dropout: 0.05
+
+# Learning rate schedule: cosine decay with 3.5% warmup
+# 100-step warmup, 2832 total iters, 2732 decay steps.
+lr_schedule:
+  name: cosine_decay
+  warmup: 100  # ~3.5% of 2832 iters
+  warmup_init: 1e-6
+  arguments: [1e-4, 2732, 1e-5]  # [peak_lr, decay_steps, final_lr]
+
+# NEFTune — DISABLED (hurts structured JSON output)
+# neftune_alpha: disabled

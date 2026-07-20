@@ -1,0 +1,83 @@
+{
+  "total": 20,
+  "json_valid": 20,
+  "schema_match": 20,
+  "exact_match": 13,
+  "json_valid_rate": 1.0,
+  "schema_match_rate": 1.0,
+  "exact_match_rate": 0.65,
+  "by_category": {
+    "tool_calls": {
+      "total": 12,
+      "json_valid": 12,
+      "schema_match": 12,
+      "exact_match": 7,
+      "json_valid_rate": 1.0,
+      "schema_match_rate": 1.0,
+      "exact_match_rate": 0.5833333333333334
+    },
+    "device_commands": {
+      "total": 8,
+      "json_valid": 8,
+      "schema_match": 8,
+      "exact_match": 6,
+      "json_valid_rate": 1.0,
+      "schema_match_rate": 1.0,
+      "exact_match_rate": 0.75
+    }
+  },
+  "novel_item_results": {
+    "tool:weather": {
+      "total": 3,
+      "json_valid": 3,
+      "schema_match": 3,
+      "correct_selection": 3,
+      "correct_selection_rate": 1.0
+    },
+    "tool:music_player": {
+      "total": 4,
+      "json_valid": 4,
+      "schema_match": 4,
+      "correct_selection": 4,
+      "correct_selection_rate": 1.0
+    },
+    "tool:reminder": {
+      "total": 3,
+      "json_valid": 3,
+      "schema_match": 3,
+      "correct_selection": 3,
+      "correct_selection_rate": 1.0
+    },
+    "device:pool_heater": {
+      "total": 2,
+      "json_valid": 2,
+      "schema_match": 2,
+      "correct_selection": 2,
+      "correct_selection_rate": 1.0
+    },
+    "device:robot_vacuum": {
+      "total": 1,
+      "json_valid": 1,
+      "schema_match": 1,
+      "correct_selection": 1,
+      "correct_selection_rate": 1.0
+    },
+    "device:smart_blinds": {
+      "total": 2,
+      "json_valid": 2,
+      "schema_match": 2,
+      "correct_selection": 2,
+      "correct_selection_rate": 1.0
+    },
+    "device:sprinkler_system": {
+      "total": 1,
+      "json_valid": 1,
+      "schema_match": 1,
+      "correct_selection": 1,
+      "correct_selection_rate": 1.0
+    }
+  },
+  "elapsed_seconds": 41.4,
+  "model": "mlx-community/Qwen2.5-3B-Instruct-4bit",
+  "adapter": "/Users/tim/Desktop/q46/assistant/training/adapters"
+}

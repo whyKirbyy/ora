@@ -1,0 +1,256 @@
+[
+  {
+    "index": 2,
+    "category": "tool_calls",
+    "user_input": "Remind me to call the dentist tomorrow at 9am",
+    "expected": {
+      "status": "complete",
+      "tool": "reminder",
+      "params": {
+        "text": "call the dentist",
+        "time": "tomorrow at 9am"
+      },
+      "missing": null,
+      "question": null,
+      "speak": null,
+      "options": null
+    },
+    "actual": {
+      "status": "complete",
+      "tool": "reminder",
+      "params": {
+        "text": "call the dentist tomorrow at 9am",
+        "time": "09:00"
+      },
+      "missing": null,
+      "question": null,
+      "speak": null,
+      "options": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 4,
+      "reasoning": "The time param '09:00' loses the 'tomorrow' date context, which would cause the reminder to trigger on the wrong day — a major functional error (-3). Additionally, the text param incorrectly includes the time information 'tomorrow at 9am' (-1 minor)."
+    },
+    "duration_ms": 9320,
+    "cost_usd": 0.008945
+  },
+  {
+    "index": 5,
+    "category": "tool_calls",
+    "user_input": "Set a reminder for groceries",
+    "expected": {
+      "status": "needs_info",
+      "tool": "reminder",
+      "params": {
+        "text": "groceries"
+      },
+      "missing": "time",
+      "question": "When should I remind you about groceries?",
+      "speak": null,
+      "options": null
+    },
+    "actual": {
+      "status": "complete",
+      "tool": "reminder",
+      "params": {
+        "text": "groceries",
+        "time": "hour"
+      },
+      "missing": null,
+      "question": null,
+      "speak": null,
+      "options": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 1,
+      "reasoning": "The status is incorrectly set to 'complete' instead of 'needs_info' (-3), and a fabricated time parameter 'hour' is provided when the user never specified a time (-3). The tool is correct, but the critical status and param errors make this functionally incorrect."
+    },
+    "duration_ms": 5480,
+    "cost_usd": 0.00583
+  },
+  {
+    "index": 11,
+    "category": "tool_calls",
+    "user_input": "Set a 25 minute timer and also remind me to take a break at 3pm",
+    "expected": {
+      "status": "complete",
+      "tool": "timer",
+      "params": {
+        "duration": "25 minutes"
+      },
+      "missing": null,
+      "question": null,
+      "speak": "I'll also set a reminder to take a break at 3pm.",
+      "options": null
+    },
+    "actual": {},
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 0,
+      "reasoning": "The actual output is an empty JSON object, missing all required fields including the correct tool selection, status, and parameters."
+    },
+    "duration_ms": 5818,
+    "cost_usd": 0.004580000000000001
+  },
+  {
+    "index": 13,
+    "category": "device_commands",
+    "user_input": "Start the robot vacuum in spot clean mode",
+    "expected": {
+      "status": "complete",
+      "actions": [
+        {
+          "device": "robot_vacuum",
+          "property": "power",
+          "value": "on"
+        },
+        {
+          "device": "robot_vacuum",
+          "property": "mode",
+          "value": "spot_clean"
+        }
+      ],
+      "missing": null,
+      "question": null
+    },
+    "actual": {
+      "status": "complete",
+      "actions": [
+        {
+          "device": "robot_vacuum",
+          "property": "mode",
+          "value": "spot_clean"
+        }
+      ],
+      "missing": null,
+      "question": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 4,
+      "reasoning": "Missing the power=on action is a major error (-3), as the user explicitly said 'start' the vacuum, which implies turning it on in addition to setting the mode."
+    },
+    "duration_ms": 5212,
+    "cost_usd": 0.00543
+  },
+  {
+    "index": 17,
+    "category": "device_commands",
+    "user_input": "Turn on the sprinklers in zone 3 for 15 minutes",
+    "expected": {
+      "status": "complete",
+      "actions": [
+        {
+          "device": "sprinkler_system",
+          "property": "power",
+          "value": "on"
+        },
+        {
+          "device": "sprinkler_system",
+          "property": "zone",
+          "value": 3
+        },
+        {
+          "device": "sprinkler_system",
+          "property": "duration",
+          "value": 15
+        }
+      ],
+      "missing": null,
+      "question": null
+    },
+    "actual": {
+      "status": "complete",
+      "actions": [
+        {
+          "device": "sprinkler_system",
+          "property": "duration",
+          "value": 15
+        },
+        {
+          "device": "sprinkler_system",
+          "property": "zone",
+          "value": 3
+        }
+      ],
+      "missing": null,
+      "question": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 4,
+      "reasoning": "The actual output is missing the power=on action, which is a critical part of turning on the sprinklers. This is a missing action error (-3 points)."
+    },
+    "duration_ms": 8860,
+    "cost_usd": 0.00575
+  },
+  {
+    "index": 18,
+    "category": "device_commands",
+    "user_input": "What's the robot vacuum doing?",
+    "expected": {
+      "status": "error",
+      "actions": [],
+      "missing": null,
+      "question": "I can control the robot vacuum but can't check its current status. Would you like me to start cleaning, dock it, or spot clean?"
+    },
+    "actual": {
+      "status": "complete",
+      "actions": [
+        {
+          "device": "robot_vacuum",
+          "property": "power",
+          "value": "off"
+        }
+      ],
+      "missing": null,
+      "question": "What's the robot vacuum doing?"
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 1,
+      "reasoning": "The user asked a status query, not a command. The model incorrectly fabricated an action to turn off the vacuum instead of recognizing it cannot check status. Wrong status field ('complete' vs 'error'), wrong actions (should be empty), and the question field just echoes the input instead of offering alternatives."
+    },
+    "duration_ms": 6291,
+    "cost_usd": 0.0059700000000000005
+  },
+  {
+    "index": 19,
+    "category": "device_commands",
+    "user_input": "Cancel the blinds",
+    "expected": {
+      "status": "cancelled",
+      "actions": [],
+      "missing": null,
+      "question": null
+    },
+    "actual": {
+      "status": "complete",
+      "actions": [
+        {
+          "device": "smart_blinds",
+          "property": "position",
+          "value": null
+        }
+      ],
+      "missing": "",
+      "question": "Cancel the blinds"
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 2,
+      "reasoning": "The status should be 'cancelled' but was 'complete', and actions should be empty but contained a device action with null value. The model failed to recognize 'cancel' as a cancellation intent rather than a device command."
+    },
+    "duration_ms": 4536,
+    "cost_usd": 0.005345
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "name": "webfetch",
+  "description": "Fetch content from a URL and convert it to readable format (markdown, text, or raw HTML). Use this to read web pages, documentation, or any URL content.",
+  "platform": "webfetch",
+  "usage": "webfetch <url> [format]\n  - url: The URL to fetch (required)\n  - format: Output format - 'markdown' (default), 'text', or 'html'",
+  "examples": [
+    "Fetch docs as markdown: {\"platform\": \"webfetch\", \"url\": \"https://example.com/docs\", \"format\": \"markdown\"}",
+    "Fetch page as plain text: {\"platform\": \"webfetch\", \"url\": \"https://example.com\", \"format\": \"text\"}",
+    "Fetch raw HTML: {\"platform\": \"webfetch\", \"url\": \"https://example.com\", \"format\": \"html\"}"
+  ]
+}

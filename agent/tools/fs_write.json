@@ -1,0 +1,10 @@
+{
+  "name": "fs_write",
+  "description": "Write content to a file. Creates parent directories if needed. Use fs_edit for partial changes instead of rewriting entire files.",
+  "platform": "filesystem",
+  "usage": "{\"platform\": \"filesystem\", \"operation\": \"write\", \"path\": \"path/to/file.txt\", \"content\": \"file content here\"}",
+  "examples": [
+    "Write new file: {\"platform\": \"filesystem\", \"operation\": \"write\", \"path\": \"src/config.json\", \"content\": \"{\\\"key\\\": \\\"value\\\"}\"}",
+    "Create file in new dir: {\"platform\": \"filesystem\", \"operation\": \"write\", \"path\": \"new/nested/dir/file.txt\", \"content\": \"hello\"}"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "total": 20,
+  "json_valid": 19,
+  "schema_match": 18,
+  "exact_match": 9,
+  "json_valid_rate": 0.95,
+  "schema_match_rate": 0.9,
+  "exact_match_rate": 0.45,
+  "by_category": {
+    "tool_calls": {
+      "total": 12,
+      "json_valid": 11,
+      "schema_match": 10,
+      "exact_match": 5,
+      "json_valid_rate": 0.9166666666666666,
+      "schema_match_rate": 0.8333333333333334,
+      "exact_match_rate": 0.4166666666666667
+    },
+    "device_commands": {
+      "total": 8,
+      "json_valid": 8,
+      "schema_match": 8,
+      "exact_match": 4,
+      "json_valid_rate": 1.0,
+      "schema_match_rate": 1.0,
+      "exact_match_rate": 0.5
+    }
+  },
+  "novel_item_results": {
+    "tool:weather": {
+      "total": 3,
+      "json_valid": 3,
+      "schema_match": 3,
+      "correct_selection": 3,
+      "correct_selection_rate": 1.0
+    },
+    "tool:music_player": {
+      "total": 4,
+      "json_valid": 4,
+      "schema_match": 3,
+      "correct_selection": 4,
+      "correct_selection_rate": 1.0
+    },
+    "tool:reminder": {
+      "total": 3,
+      "json_valid": 3,
+      "schema_match": 3,
+      "correct_selection": 3,
+      "correct_selection_rate": 1.0
+    },
+    "device:pool_heater": {
+      "total": 2,
+      "json_valid": 2,
+      "schema_match": 2,
+      "correct_selection": 2,
+      "correct_selection_rate": 1.0
+    },
+    "device:robot_vacuum": {
+      "total": 1,
+      "json_valid": 1,
+      "schema_match": 1,
+      "correct_selection": 1,
+      "correct_selection_rate": 1.0
+    },
+    "device:smart_blinds": {
+      "total": 2,
+      "json_valid": 2,
+      "schema_match": 2,
+      "correct_selection": 2,
+      "correct_selection_rate": 1.0
+    },
+    "device:sprinkler_system": {
+      "total": 1,
+      "json_valid": 1,
+      "schema_match": 1,
+      "correct_selection": 1,
+      "correct_selection_rate": 1.0
+    }
+  },
+  "elapsed_seconds": 38.6,
+  "model": "mlx-community/Qwen2.5-3B-Instruct-4bit",
+  "adapter": null
+}

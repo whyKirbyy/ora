@@ -1,0 +1,36 @@
+{
+  "total": 438,
+  "passed": 371,
+  "failed": 67,
+  "pass_rate": 0.8470319634703196,
+  "avg_score": 8.2,
+  "by_category": {
+    "conversation": {
+      "total": 144,
+      "passed": 120,
+      "pass_rate": 0.8333333333333334,
+      "avg_score": 7.1
+    },
+    "tool_calls": {
+      "total": 184,
+      "passed": 159,
+      "pass_rate": 0.8641304347826086,
+      "avg_score": 8.85
+    },
+    "device_commands": {
+      "total": 110,
+      "passed": 92,
+      "pass_rate": 0.8363636363636363,
+      "avg_score": 8.55
+    }
+  },
+  "exact_match_agreement": {
+    "exact_match_and_pass": 220,
+    "exact_match_and_fail": 0,
+    "no_exact_match_and_pass": 151,
+    "no_exact_match_and_fail": 67
+  },
+  "timestamp": "2026-03-18T19:11:47.152Z",
+  "duration_total_ms": 1179357,
+  "cost_total_usd": 1.3034
+}

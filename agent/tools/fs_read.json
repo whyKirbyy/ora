@@ -1,0 +1,11 @@
+{
+  "name": "fs_read",
+  "description": "Read file contents with line numbers. Supports reading specific line ranges with offset/limit. Use this instead of 'cat' for better output.",
+  "platform": "filesystem",
+  "usage": "Read a file with line numbers:\n  {\"platform\": \"filesystem\", \"operation\": \"read\", \"path\": \"src/index.ts\"}\n\nRead lines 100-150:\n  {\"platform\": \"filesystem\", \"operation\": \"read\", \"path\": \"src/index.ts\", \"offset\": 99, \"limit\": 50}",
+  "examples": [
+    "Read entire file: {\"platform\": \"filesystem\", \"operation\": \"read\", \"path\": \"package.json\"}",
+    "Read lines 50-100: {\"platform\": \"filesystem\", \"operation\": \"read\", \"path\": \"src/app.ts\", \"offset\": 49, \"limit\": 50}",
+    "Read without line numbers: {\"platform\": \"filesystem\", \"operation\": \"read\", \"path\": \"README.md\", \"lineNumbers\": false}"
+  ]
+}

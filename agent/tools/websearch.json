@@ -1,0 +1,11 @@
+{
+  "name": "websearch",
+  "description": "Search the web for real-time information using Anthropic's built-in web search. Use this for current events, recent documentation, live data, or anything that may have changed since training.",
+  "platform": "websearch",
+  "usage": "search {query}",
+  "examples": [
+    "search latest news on TypeScript 5.4",
+    "search current weather in San Francisco",
+    "search nodejs best practices 2024"
+  ]
+}

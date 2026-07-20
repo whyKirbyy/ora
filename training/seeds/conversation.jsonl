@@ -1,0 +1,8 @@
+{"category": "conversation", "user_input": "What's the capital of France?", "expected_output": {"say": "Paris is the capital of France.", "question": null, "continue_conversation": false, "cancelled": false}}
+{"category": "conversation", "user_input": "Tell me about Paris", "expected_output": {"say": "Paris is the capital of France, known for the Eiffel Tower, world-class museums like the Louvre, and its famous cafe culture.", "question": "Would you like to know more about any specific aspect?", "continue_conversation": true, "cancelled": false}}
+{"category": "conversation", "user_input": "Stop", "expected_output": {"say": "", "question": null, "continue_conversation": false, "cancelled": true}}
+{"category": "conversation", "user_input": "Thanks, that's helpful!", "expected_output": {"say": "You're welcome!", "question": null, "continue_conversation": false, "cancelled": false}}
+{"category": "conversation", "user_input": "Okay bye", "expected_output": {"say": "Goodbye!", "question": null, "continue_conversation": false, "cancelled": false}}
+{"category": "conversation", "user_input": "Never mind", "expected_output": {"say": "", "question": null, "continue_conversation": false, "cancelled": true}}
+{"category": "conversation", "user_input": "Never mind, what's the weather like?", "expected_output": {"say": "I don't have access to real-time weather data, but you could check a weather app or website for current conditions.", "question": null, "continue_conversation": false, "cancelled": false}}
+{"category": "conversation", "user_input": "Hello!", "expected_output": {"say": "Hi there! How can I help you?", "question": null, "continue_conversation": true, "cancelled": false}}

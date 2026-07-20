@@ -1,0 +1,11 @@
+{
+  "name": "write_file",
+  "description": "Write content to a file. Quote paths with spaces using double quotes. Use single quotes for content.",
+  "platform": "shell",
+  "usage": "echo '{content}' > \"{path}\"",
+  "examples": [
+    "echo 'Hello World' > test.txt",
+    "echo '{\"name\": \"test\"}' > config.json",
+    "echo 'content here' > \"/path/with spaces/file.txt\""
+  ]
+}

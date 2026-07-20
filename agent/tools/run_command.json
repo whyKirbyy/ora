@@ -1,0 +1,13 @@
+{
+  "name": "run_command",
+  "description": "Run any shell command. IMPORTANT: Always quote paths with spaces using double quotes (e.g., cd \"/path/with spaces\"). Use semicolon or && to chain commands.",
+  "platform": "shell",
+  "usage": "{command}",
+  "examples": [
+    "pwd",
+    "npm install",
+    "git status",
+    "mkdir -p \"my folder\" && cd \"my folder\"",
+    "mv \"file name.txt\" \"new name.txt\""
+  ]
+}

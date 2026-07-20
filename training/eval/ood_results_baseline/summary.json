@@ -1,0 +1,30 @@
+{
+  "total": 20,
+  "passed": 13,
+  "failed": 7,
+  "pass_rate": 0.65,
+  "avg_score": 7.1,
+  "by_category": {
+    "tool_calls": {
+      "total": 12,
+      "passed": 9,
+      "pass_rate": 0.75,
+      "avg_score": 7.58
+    },
+    "device_commands": {
+      "total": 8,
+      "passed": 4,
+      "pass_rate": 0.5,
+      "avg_score": 6.38
+    }
+  },
+  "exact_match_agreement": {
+    "exact_match_and_pass": 9,
+    "exact_match_and_fail": 0,
+    "no_exact_match_and_pass": 4,
+    "no_exact_match_and_fail": 7
+  },
+  "timestamp": "2026-03-17T10:57:26.433Z",
+  "duration_total_ms": 73600,
+  "cost_total_usd": 0.0616
+}

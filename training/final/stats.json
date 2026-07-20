@@ -1,0 +1,22 @@
+{
+  "v4_merge": {
+    "total_generated": 427,
+    "replaced": 22,
+    "net_new": 405
+  },
+  "train_total": 3961,
+  "train_categories": {
+    "conversation": 1295,
+    "device_commands": 963,
+    "scene": 55,
+    "tool_calls": 1648
+  },
+  "val_total": 438,
+  "val_categories": {
+    "conversation": 144,
+    "device_commands": 104,
+    "scene": 6,
+    "tool_calls": 184
+  },
+  "total": 4399
+}

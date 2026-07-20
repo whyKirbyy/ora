@@ -1,0 +1,1329 @@
+[
+  {
+    "index": 14,
+    "category": "device_commands",
+    "user_input": "make the— lock sort of up the house",
+    "expected": {
+      "status": "complete",
+      "actions": [
+        {
+          "device": "front_door_lock",
+          "property": "state",
+          "value": "lock"
+        },
+        {
+          "device": "garage_door",
+          "property": "state",
+          "value": "close"
+        }
+      ],
+      "missing": null,
+      "question": null
+    },
+    "actual": {
+      "status": "complete",
+      "actions": [
+        {
+          "device": "front_door_lock",
+          "property": "state",
+          "value": "unlock"
+        },
+        {
+          "device": "garage_door",
+          "property": "state",
+          "value": "close"
+        }
+      ],
+      "missing": null,
+      "question": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 4,
+      "reasoning": "The front_door_lock value is 'unlock' instead of 'lock' — the user said 'lock up the house', meaning to secure it, so the value should be 'lock'. This is a wrong value error (-3)."
+    },
+    "duration_ms": 4067,
+    "cost_usd": 0.00597
+  },
+  {
+    "index": 38,
+    "category": "tool_calls",
+    "user_input": "I wanna convert units",
+    "expected": {
+      "status": "complete",
+      "tool": "tool_help",
+      "params": {
+        "specific_tool": "unit_converter"
+      },
+      "missing": null,
+      "question": null,
+      "speak": null,
+      "options": null
+    },
+    "actual": {
+      "status": "needs_info",
+      "tool": "unit_converter",
+      "params": {},
+      "missing": "value",
+      "question": "What value do you want to convert?",
+      "speak": null,
+      "options": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 3,
+      "reasoning": "Wrong tool selected (unit_converter vs tool_help) and wrong status (needs_info vs complete). Both are major errors (-3 each). While the actual output's approach of asking for more info is reasonable, it doesn't match the expected behavior of providing tool help."
+    },
+    "duration_ms": 5344,
+    "cost_usd": 0.005605000000000001
+  },
+  {
+    "index": 43,
+    "category": "device_commands",
+    "user_input": "Preheat the oven and kick on the kitchen exhaust fan.",
+    "expected": {
+      "status": "needs_info",
+      "actions": [
+        {
+          "device": "oven",
+          "property": "temperature",
+          "value": null
+        },
+        {
+          "device": "kitchen_fan",
+          "property": "power",
+          "value": "on"
+        }
+      ],
+      "missing": "actions[0].value",
+      "question": "What temperature for the oven?"
+    },
+    "actual": {
+      "status": "complete",
+      "actions": [
+        {
+          "device": "oven",
+          "property": "temperature",
+          "value": 200
+        },
+        {
+          "device": "kitchen_fan",
+          "property": "power",
+          "value": "on"
+        }
+      ],
+      "missing": null,
+      "question": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 4,
+      "reasoning": "Both devices are correctly identified and the kitchen fan action is correct. However, the oven temperature was assumed (200) rather than asking the user, making status 'complete' incorrect—it should be 'needs_info'. Wrong value (-3) and wrong status (-3) are major errors."
+    },
+    "duration_ms": 4551,
+    "cost_usd": 0.006274999999999999
+  },
+  {
+    "index": 50,
+    "category": "device_commands",
+    "user_input": "Cool mode. Set temp to.",
+    "expected": {
+      "status": "needs_info",
+      "actions": [
+        {
+          "device": "thermostat",
+          "property": "mode",
+          "value": "cool"
+        },
+        {
+          "device": "thermostat",
+          "property": "temperature",
+          "value": null
+        }
+      ],
+      "missing": "actions[1].value",
+      "question": "What temperature for the thermostat?"
+    },
+    "actual": {
+      "status": "needs_info",
+      "actions": [
+        {
+          "device": "thermostat",
+          "property": "mode",
+          "value": "cool"
+        },
+        {
+          "device": "living_room_ac",
+          "property": "mode",
+          "value": "cool"
+        },
+        {
+          "device": "bedroom_ac",
+          "property": "mode",
+          "value": "cool"
+        }
+      ],
+      "missing": null,
+      "question": "What temperature for the ACs?"
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 3,
+      "reasoning": "The thermostat cool mode action is correct, but the model added two unrequested device actions (living_room_ac, bedroom_ac) instead of including the temperature action with null value. The missing field is null instead of identifying the missing temperature value, and the critical temperature-setting action is entirely absent (-3 for missing action, -3 for extra wrong devices, -1 for incorrect missing field)."
+    },
+    "duration_ms": 8749,
+    "cost_usd": 0.010190000000000001
+  },
+  {
+    "index": 77,
+    "category": "conversation",
+    "user_input": "What is the speed of light?",
+    "expected": {
+      "say": "The speed of light is approximately 299,792 kilometers per second in a vacuum.",
+      "question": "Do you know why it's considered a cosmic speed limit?",
+      "continue_conversation": true,
+      "cancelled": false
+    },
+    "actual": {
+      "say": "I don't have reliable information on that. I can help with your devices, timers, alarms, or calculations though.",
+      "question": "Anything else I can help with?",
+      "continue_conversation": true,
+      "cancelled": false
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 1,
+      "reasoning": "The response fails to answer a basic factual question about the speed of light, incorrectly claiming it doesn't have reliable information. The structural fields are reasonable but the core answer is completely wrong."
+    },
+    "duration_ms": 4712,
+    "cost_usd": 0.00498
+  },
+  {
+    "index": 83,
+    "category": "device_commands",
+    "user_input": "Stop everything, I'm furious.",
+    "expected": {
+      "status": "cancelled",
+      "actions": [],
+      "missing": null,
+      "question": null
+    },
+    "actual": {
+      "status": "error",
+      "actions": [],
+      "missing": null,
+      "question": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 4,
+      "reasoning": "The status field should be 'cancelled' but the model produced 'error', which is not a valid status value per the schema (complete/needs_info/cancelled). While the actions and other fields are correct, using an invalid status value is a major error (-3 points)."
+    },
+    "duration_ms": 4531,
+    "cost_usd": 0.005445
+  },
+  {
+    "index": 92,
+    "category": "conversation",
+    "user_input": "I've got nothing to do, amuse me",
+    "expected": {
+      "say": "How about a joke? Why don't scientists trust atoms? Because they make up everything!",
+      "question": "Shall I tell you another?",
+      "continue_conversation": true,
+      "cancelled": false
+    },
+    "actual": {
+      "say": "Did you know that octopuses have three hearts and blue blood?",
+      "question": null,
+      "continue_conversation": false,
+      "cancelled": false
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 3,
+      "reasoning": "The response attempts to amuse with a fun fact which is a reasonable approach, but it fails to continue the conversation (continue_conversation should be true, and a follow-up question should be asked), losing 4 points on structural fields. The say content is acceptable but less engaging than a joke."
+    },
+    "duration_ms": 4685,
+    "cost_usd": 0.005435
+  },
+  {
+    "index": 94,
+    "category": "tool_calls",
+    "user_input": "Wake me up in 8 hours",
+    "expected": {
+      "status": "complete",
+      "tool": "alarm",
+      "params": {
+        "time": "in 8 hours"
+      },
+      "missing": null,
+      "question": null,
+      "speak": null,
+      "options": null
+    },
+    "actual": {
+      "status": "complete",
+      "tool": "timer",
+      "params": {
+        "duration": "8 hours"
+      },
+      "missing": null,
+      "question": null,
+      "speak": null,
+      "options": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 0,
+      "reasoning": "The actual output selected 'timer' instead of the correct tool 'alarm'. Selecting the wrong tool is a critical error resulting in a score of 0."
+    },
+    "duration_ms": 4636,
+    "cost_usd": 0.005035
+  },
+  {
+    "index": 102,
+    "category": "tool_calls",
+    "user_input": "Tell me 10 bang.",
+    "expected": {
+      "status": "complete",
+      "tool": "calculator",
+      "params": {
+        "expression": "10!"
+      },
+      "missing": null,
+      "question": null,
+      "speak": null,
+      "options": null
+    },
+    "actual": {
+      "status": "error",
+      "tool": null,
+      "params": {},
+      "missing": null,
+      "question": null,
+      "speak": "I don't have a tool called 'tell'.",
+      "options": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 0,
+      "reasoning": "The model failed to select the correct tool (calculator) and instead returned an error status, completely missing that '10 bang' means 10 factorial (10!)."
+    },
+    "duration_ms": 4438,
+    "cost_usd": 0.005015
+  },
+  {
+    "index": 106,
+    "category": "device_commands",
+    "user_input": "Turn on the thermostat and set it to auto mode",
+    "expected": {
+      "status": "complete",
+      "actions": [
+        {
+          "device": "thermostat",
+          "property": "power",
+          "value": "on"
+        },
+        {
+          "device": "thermostat",
+          "property": "mode",
+          "value": "auto"
+        }
+      ],
+      "missing": null,
+      "question": null
+    },
+    "actual": {
+      "status": "complete",
+      "actions": [
+        {
+          "device": "thermostat",
+          "property": "mode",
+          "value": "auto"
+        }
+      ],
+      "missing": null,
+      "question": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 4,
+      "reasoning": "The model correctly identified the thermostat and set mode to auto, but missed the explicit 'turn on' action (power=on), which is a missing action worth -3 points."
+    },
+    "duration_ms": 3670,
+    "cost_usd": 0.0055049999999999995
+  },
+  {
+    "index": 110,
+    "category": "conversation",
+    "user_input": "I'm finished, you can skip that.",
+    "expected": {
+      "say": "",
+      "question": null,
+      "continue_conversation": false,
+      "cancelled": true
+    },
+    "actual": {
+      "say": "Okay, let's move on.",
+      "question": null,
+      "continue_conversation": false,
+      "cancelled": false
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 4,
+      "reasoning": "The 'cancelled' field should be true since the user explicitly said to skip something, indicating cancellation. The say field and other structural fields are reasonable, but the incorrect cancelled flag costs 1 point."
+    },
+    "duration_ms": 4082,
+    "cost_usd": 0.004785
+  },
+  {
+    "index": 121,
+    "category": "tool_calls",
+    "user_input": "Hey, can you help me with the timer tool?",
+    "expected": {
+      "status": "complete",
+      "tool": "tool_help",
+      "params": {
+        "tool_name": "timer"
+      },
+      "missing": null,
+      "question": null,
+      "speak": null,
+      "options": null
+    },
+    "actual": {
+      "status": "complete",
+      "tool": "tool_help",
+      "params": {
+        "specific_tool": "timer"
+      },
+      "missing": null,
+      "question": null,
+      "speak": null,
+      "options": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 7,
+      "reasoning": "Correct tool selected and status is correct, but the parameter key is 'specific_tool' instead of 'tool_name', which is a wrong param name that could cause the tool to fail. This is a major error (-3)."
+    },
+    "duration_ms": 4677,
+    "cost_usd": 0.005455
+  },
+  {
+    "index": 129,
+    "category": "conversation",
+    "user_input": "Tell me something fun, I'm bored",
+    "expected": {
+      "say": "How about a joke? Why don't scientists trust atoms? Because they make up everything!",
+      "question": "Shall I tell you another?",
+      "continue_conversation": true,
+      "cancelled": false
+    },
+    "actual": {
+      "say": "Did you know that honey never spoils? Archaeologists have found pots of honey in ancient Egyptian tombs that are over 3,000 years old.",
+      "question": null,
+      "continue_conversation": false,
+      "cancelled": false
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 4,
+      "reasoning": "The response shares a fun fact which is a reasonable alternative to a joke, but it fails to ask a follow-up question and sets continue_conversation to false, missing an opportunity to keep the bored user engaged (-2 for continue_conversation, -2 for missing question)."
+    },
+    "duration_ms": 6294,
+    "cost_usd": 0.005425
+  },
+  {
+    "index": 140,
+    "category": "device_commands",
+    "user_input": "cancel the vacuum",
+    "expected": {
+      "status": "complete",
+      "actions": [
+        {
+          "device": "robot_vacuum",
+          "property": "power",
+          "value": "off"
+        }
+      ],
+      "missing": null,
+      "question": null,
+      "scene": null
+    },
+    "actual": {
+      "status": "cancelled",
+      "actions": [],
+      "missing": null,
+      "question": null,
+      "scene": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 0,
+      "reasoning": "The model interpreted 'cancel' as cancelling the command itself rather than stopping the vacuum. It failed to identify the correct device action (turning off the robot_vacuum) and set status to 'cancelled' instead of 'complete', producing no actions at all."
+    },
+    "duration_ms": 4540,
+    "cost_usd": 0.005569999999999999
+  },
+  {
+    "index": 158,
+    "category": "device_commands",
+    "user_input": "Activate romance mode",
+    "expected": {
+      "status": "needs_info",
+      "actions": [],
+      "missing": null,
+      "question": "I don't have a romance scene configured. Available scenes are: bedtime, morning, movie_night, away, dinner, party, focus, and relax. Would one of those work, or would you like to control specific devices?",
+      "scene": null
+    },
+    "actual": {
+      "status": "complete",
+      "actions": [],
+      "missing": null,
+      "question": null,
+      "scene": "party"
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 1,
+      "reasoning": "The model incorrectly set status to 'complete' and mapped 'romance mode' to the 'party' scene, when the correct behavior was to indicate 'needs_info' since no romance scene exists, and ask the user to choose from available scenes."
+    },
+    "duration_ms": 3826,
+    "cost_usd": 0.00569
+  },
+  {
+    "index": 185,
+    "category": "tool_calls",
+    "user_input": "Uh, stop the thing going beep beep",
+    "expected": {
+      "status": "needs_info",
+      "tool": "cancel_scheduled",
+      "params": {},
+      "missing": "target_type",
+      "question": "Do you want to cancel a timer or an alarm?",
+      "speak": null,
+      "options": null
+    },
+    "actual": {
+      "status": "error",
+      "tool": null,
+      "params": {},
+      "missing": null,
+      "question": null,
+      "speak": "I didn't understand that. Could you rephrase?",
+      "options": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 1,
+      "reasoning": "The actual output fails to select the correct tool ('cancel_scheduled') and uses an invalid status ('error' instead of 'needs_info'), resulting in critical and major errors that prevent correct functionality."
+    },
+    "duration_ms": 3825,
+    "cost_usd": 0.005235
+  },
+  {
+    "index": 190,
+    "category": "device_commands",
+    "user_input": "Set the temp to 200.",
+    "expected": {
+      "status": "error",
+      "actions": [],
+      "missing": null,
+      "question": null
+    },
+    "actual": {
+      "status": "complete",
+      "actions": [
+        {
+          "device": "oven",
+          "property": "temperature",
+          "value": 200
+        }
+      ],
+      "missing": null,
+      "question": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 3,
+      "reasoning": "The user's request 'set the temp to 200' is ambiguous about which device, and 200 is out of range for a thermostat. The expected output treats this as an error. The model assumed 'oven' without clarification and marked status as 'complete', which is incorrect — it should have flagged ambiguity. Wrong status (-3) and fabricated device assumption without asking (-3)."
+    },
+    "duration_ms": 11790,
+    "cost_usd": 0.013355
+  },
+  {
+    "index": 207,
+    "category": "device_commands",
+    "user_input": "Turn on the oven and set the kitchen lights",
+    "expected": {
+      "status": "needs_info",
+      "actions": [
+        {
+          "device": "oven",
+          "property": "power",
+          "value": "on"
+        },
+        {
+          "device": "kitchen_lights",
+          "property": "brightness",
+          "value": null
+        }
+      ],
+      "missing": "actions[1].value",
+      "question": "What brightness for the kitchen lights?",
+      "scene": null
+    },
+    "actual": {
+      "status": "needs_info",
+      "actions": [
+        {
+          "device": "oven",
+          "property": "power",
+          "value": "on"
+        },
+        {
+          "device": "kitchen_lights",
+          "property": "power",
+          "value": "on"
+        }
+      ],
+      "missing": null,
+      "question": "What temperature for the oven?",
+      "scene": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 4,
+      "reasoning": "Oven action is correct, but 'set the kitchen lights' implies configuring a value (like brightness), not just turning on—wrong property for kitchen_lights (-3). The question asks about oven temperature instead of kitchen light brightness, which is the actual ambiguous part (-3). Status correctly set to needs_info (+0)."
+    },
+    "duration_ms": 14502,
+    "cost_usd": 0.016645
+  },
+  {
+    "index": 211,
+    "category": "tool_calls",
+    "user_input": "Can you cut the alarm?",
+    "expected": {
+      "status": "needs_info",
+      "tool": "cancel_scheduled",
+      "params": {
+        "target_type": "alarm"
+      },
+      "missing": "label",
+      "question": "Which alarm would you like to cancel?",
+      "speak": null,
+      "options": null
+    },
+    "actual": {
+      "status": "needs_info",
+      "tool": "cancel_scheduled",
+      "params": {},
+      "missing": "target_type",
+      "question": "Which alarm would you like to cancel?",
+      "speak": null,
+      "options": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 4,
+      "reasoning": "The tool is correct and status is correct, but the actual output fails to include target_type='alarm' in params (which the user clearly specified) and incorrectly lists 'target_type' as missing instead of 'label'. This is a major parameter error (-3) plus incorrect missing field (-3)."
+    },
+    "duration_ms": 5611,
+    "cost_usd": 0.007535
+  },
+  {
+    "index": 216,
+    "category": "tool_calls",
+    "user_input": "Stop that alarm from ringing.",
+    "expected": {
+      "status": "needs_info",
+      "tool": "cancel_scheduled",
+      "params": {
+        "target_type": "alarm"
+      },
+      "missing": "label",
+      "question": "Which alarm would you like to cancel?",
+      "speak": null,
+      "options": null
+    },
+    "actual": {
+      "status": "complete",
+      "tool": "cancel_scheduled",
+      "params": {
+        "target_type": "alarm"
+      },
+      "missing": null,
+      "question": null,
+      "speak": null,
+      "options": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 4,
+      "reasoning": "Correct tool selected and target_type is correct, but status is 'complete' instead of 'needs_info' (-3), and the model fails to ask which alarm to cancel, missing the required 'label' parameter identification (-3). However, tool and basic params are correct (+7 base, -6 = 4 after deductions, but minimum with correct tool is higher). Final: 4."
+    },
+    "duration_ms": 5928,
+    "cost_usd": 0.006465
+  },
+  {
+    "index": 231,
+    "category": "tool_calls",
+    "user_input": "note down meeting at 3 PM tomorrow",
+    "expected": {
+      "status": "complete",
+      "tool": "note_taker",
+      "params": {
+        "action": "create",
+        "content": "meeting at 3 PM tomorrow"
+      },
+      "missing": null,
+      "question": null,
+      "speak": null,
+      "options": null
+    },
+    "actual": {
+      "status": "complete",
+      "tool": "reminder",
+      "params": {
+        "text": "meeting",
+        "time": "tomorrow 3 PM"
+      },
+      "missing": null,
+      "question": null,
+      "speak": null,
+      "options": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 0,
+      "reasoning": "The actual output selected the wrong tool ('reminder' instead of 'note_taker'), which is a critical error resulting in a score of 0."
+    },
+    "duration_ms": 3494,
+    "cost_usd": 0.005105
+  },
+  {
+    "index": 233,
+    "category": "tool_calls",
+    "user_input": "Set a four",
+    "expected": {
+      "status": "needs_info",
+      "tool": "timer",
+      "params": {},
+      "missing": "duration",
+      "question": "How long should the timer be set for?",
+      "speak": null,
+      "options": null
+    },
+    "actual": {
+      "status": "needs_confirmation",
+      "tool": "alarm",
+      "params": {
+        "time": null
+      },
+      "missing": null,
+      "question": "Do you mean 4 AM or 4 PM?",
+      "speak": null,
+      "options": [
+        "04:00",
+        "16:00"
+      ]
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 0,
+      "reasoning": "Wrong tool selected: 'alarm' instead of 'timer'. This is a critical error resulting in a score of 0."
+    },
+    "duration_ms": 9964,
+    "cost_usd": 0.00496
+  },
+  {
+    "index": 258,
+    "category": "conversation",
+    "user_input": "Why are we here?",
+    "expected": {
+      "say": "That's a deep question. Many find meaning through relationships, personal growth, or contributing to society.",
+      "question": "Is there a specific philosophy you are interested in?",
+      "continue_conversation": true,
+      "cancelled": false
+    },
+    "actual": {
+      "say": "I'm here to help you with anything you need. I'm Ora, your home assistant.",
+      "question": null,
+      "continue_conversation": true,
+      "cancelled": false
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 4,
+      "reasoning": "The response interprets the question literally about the assistant's purpose rather than engaging with the philosophical nature of the question as expected. It also lacks a follow-up question which would have been appropriate for continuing the conversation."
+    },
+    "duration_ms": 7767,
+    "cost_usd": 0.004975
+  },
+  {
+    "index": 259,
+    "category": "tool_calls",
+    "user_input": "Remove the upcoming event from my calendar.",
+    "expected": {
+      "status": "needs_info",
+      "tool": "cancel_scheduled",
+      "params": {},
+      "missing": "target_type",
+      "question": "Do you want to cancel a timer or an alarm?",
+      "speak": null,
+      "options": null
+    },
+    "actual": {
+      "status": "error",
+      "tool": null,
+      "params": {},
+      "missing": null,
+      "question": null,
+      "speak": "I don't have a calendar tool available. I can help with calculations, timers, alarms, and unit conversions.",
+      "options": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 1,
+      "reasoning": "The actual output fails to select the correct tool ('cancel_scheduled') and uses an invalid status ('error' instead of 'needs_info'), missing the critical requirement of correct tool selection and proper status handling."
+    },
+    "duration_ms": 5035,
+    "cost_usd": 0.005325
+  },
+  {
+    "index": 269,
+    "category": "tool_calls",
+    "user_input": "Calculate the time in Tokyo",
+    "expected": {
+      "status": "error",
+      "tool": "calculator",
+      "params": {},
+      "missing": "expression",
+      "question": null,
+      "speak": "I can calculate mathematical expressions, but I cannot determine the current time in Tokyo.",
+      "options": null
+    },
+    "actual": {
+      "status": "error",
+      "tool": null,
+      "params": {},
+      "missing": null,
+      "question": null,
+      "speak": "I don't have a weather tool available. I can help with calculations, timers, alarms, and unit conversions.",
+      "options": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 4,
+      "reasoning": "The status='error' is correct, but the tool field is null instead of 'calculator' (critical mismatch per rubric). Additionally, the speak message incorrectly mentions weather tools rather than explaining the calculator limitation, and missing field is null instead of 'expression'."
+    },
+    "duration_ms": 10807,
+    "cost_usd": 0.01138
+  },
+  {
+    "index": 276,
+    "category": "conversation",
+    "user_input": "Is pizza a vegetable?",
+    "expected": {
+      "say": "No, pizza is not considered a vegetable, though tomato paste is derived from one.",
+      "question": "Do you have any other food trivia questions?",
+      "continue_conversation": true,
+      "cancelled": false
+    },
+    "actual": {
+      "say": "Pizza is traditionally considered a savory dish, but it is often classified as a bread-based food in the US.",
+      "question": null,
+      "continue_conversation": false,
+      "cancelled": false
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 3,
+      "reasoning": "The response fails to directly answer 'No' to the question, instead giving a vague classification that doesn't address the core question. Additionally, question is null and continue_conversation is false, losing points for structural fields."
+    },
+    "duration_ms": 4298,
+    "cost_usd": 0.00507
+  },
+  {
+    "index": 281,
+    "category": "tool_calls",
+    "user_input": "Turn off the timer that is running.",
+    "expected": {
+      "status": "complete",
+      "tool": "cancel_scheduled",
+      "params": {
+        "target_type": "timer",
+        "label": "running"
+      },
+      "missing": null,
+      "question": null,
+      "speak": null,
+      "options": null
+    },
+    "actual": {
+      "status": "needs_info",
+      "tool": "cancel_scheduled",
+      "params": {},
+      "missing": "target_type",
+      "question": "Which timer would you like to cancel?",
+      "speak": null,
+      "options": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 3,
+      "reasoning": "The tool is correct, but status is 'needs_info' instead of 'complete', and required params (target_type and label) are missing. Two major errors: wrong status (-3) and missing required params (-3)."
+    },
+    "duration_ms": 3831,
+    "cost_usd": 0.005455
+  },
+  {
+    "index": 315,
+    "category": "device_commands",
+    "user_input": "The morning light is too bright, dim it",
+    "expected": {
+      "status": "needs_info",
+      "actions": [
+        {
+          "device": "bedroom_lights",
+          "property": "brightness",
+          "value": null
+        }
+      ],
+      "missing": "actions[0].value",
+      "question": "What brightness level would you like?",
+      "scene": null
+    },
+    "actual": {
+      "status": "complete",
+      "actions": [
+        {
+          "device": "living_room_lights",
+          "property": "brightness",
+          "value": 20
+        }
+      ],
+      "missing": null,
+      "question": null,
+      "scene": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 4,
+      "reasoning": "The property (brightness) is correct and picking a low value like 20 is a reasonable interpretation of 'dim it', but the device is wrong (living_room_lights vs bedroom_lights, -1 minor) and status should be 'needs_info' since the exact brightness level wasn't specified (-3 major for wrong status). However, choosing a default dim value and marking complete is a defensible interpretation, so the status penalty is reduced to -2. The device mismatch is ambiguous since 'morning light' could refer to either room, but bedroom is more standard."
+    },
+    "duration_ms": 6824,
+    "cost_usd": 0.0075899999999999995
+  },
+  {
+    "index": 319,
+    "category": "conversation",
+    "user_input": "What's the score over there",
+    "expected": {
+      "say": "I can't see the current score. Would you like me to search for sports updates?",
+      "question": null,
+      "continue_conversation": true,
+      "cancelled": false
+    },
+    "actual": {
+      "say": "I don't have access to sports scores. A sports app would be more helpful for that.",
+      "question": null,
+      "continue_conversation": false,
+      "cancelled": false
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 4,
+      "reasoning": "The response conveys similar inability to provide scores but fails to offer help (expected offers to search for sports updates) and sets continue_conversation to false when it should be true (-2), missing an opportunity to assist the user further."
+    },
+    "duration_ms": 4016,
+    "cost_usd": 0.005025000000000001
+  },
+  {
+    "index": 325,
+    "category": "conversation",
+    "user_input": "What's the number one pizza topping?",
+    "expected": {
+      "say": "I don't eat, but pepperoni seems to be a universally popular choice.",
+      "question": "What is your favorite topping?",
+      "continue_conversation": true,
+      "cancelled": false
+    },
+    "actual": {
+      "say": "I don't eat, but pepperoni seems to be the universally popular choice.",
+      "question": null,
+      "continue_conversation": false,
+      "cancelled": false
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 4,
+      "reasoning": "The say field is nearly identical and conveys the same meaning (5/5), but question is null instead of a follow-up (-2) and continue_conversation is false instead of true (-2), bringing the score to 4."
+    },
+    "duration_ms": 4555,
+    "cost_usd": 0.00511
+  },
+  {
+    "index": 341,
+    "category": "device_commands",
+    "user_input": "Tell me to speed",
+    "expected": {
+      "status": "complete",
+      "actions": [
+        {
+          "device": "living_room_fan",
+          "property": "speed",
+          "value": "high"
+        }
+      ],
+      "missing": null,
+      "question": null
+    },
+    "actual": {
+      "status": "needs_info",
+      "actions": [
+        {
+          "device": "living_room_fan",
+          "property": "speed",
+          "value": null
+        }
+      ],
+      "missing": "actions[0].value",
+      "question": "What speed should I set the living room fan to?"
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 5,
+      "reasoning": "The model correctly identified the device and property, but the user's input 'Tell me to speed' is genuinely ambiguous and doesn't specify a speed value. The model's needs_info status with a clarifying question is arguably more reasonable than assuming 'high', but differs from expected output on value (-3) and status (-1), partially offset by the reasonable interpretation."
+    },
+    "duration_ms": 5551,
+    "cost_usd": 0.006355
+  },
+  {
+    "index": 360,
+    "category": "tool_calls",
+    "user_input": "I need a beep at 8 in the evening tomorrow",
+    "expected": {
+      "status": "complete",
+      "tool": "alarm",
+      "params": {
+        "time": "tomorrow at 20:00"
+      },
+      "missing": null,
+      "question": null,
+      "speak": null,
+      "options": null
+    },
+    "actual": {
+      "status": "complete",
+      "tool": "alarm",
+      "params": {
+        "time": "20:00",
+        "label": "beep"
+      },
+      "missing": null,
+      "question": null,
+      "speak": null,
+      "options": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 5,
+      "reasoning": "Correct tool selected and valid JSON structure, but the time parameter is missing the 'tomorrow' component which is critical for setting the alarm on the correct date. The added 'label' field is minor but the missing date context is a major error (-3)."
+    },
+    "duration_ms": 5107,
+    "cost_usd": 0.0056099999999999995
+  },
+  {
+    "index": 365,
+    "category": "device_commands",
+    "user_input": "movie night setup",
+    "expected": {
+      "status": "needs_info",
+      "actions": [
+        {
+          "device": "tv",
+          "property": "power",
+          "value": "on"
+        },
+        {
+          "device": "living_room_lights",
+          "property": "brightness",
+          "value": null
+        }
+      ],
+      "missing": "actions[1].value",
+      "question": "How dim should I set the living room lights?"
+    },
+    "actual": {
+      "status": "complete",
+      "actions": [
+        {
+          "device": "tv",
+          "property": "power",
+          "value": "on"
+        },
+        {
+          "device": "tv",
+          "property": "input",
+          "value": "movie"
+        },
+        {
+          "device": "living_room_lights",
+          "property": "brightness",
+          "value": 20
+        },
+        {
+          "device": "bedroom_lights",
+          "property": "brightness",
+          "value": 20
+        },
+        {
+          "device": "kitchen_lights",
+          "property": "brightness",
+          "value": 20
+        },
+        {
+          "device": "bathroom_lights",
+          "property": "brightness",
+          "value": 20
+        },
+        {
+          "device": "hallway_lights",
+          "property": "brightness",
+          "value": 20
+        },
+        {
+          "device": "living_room_fan",
+          "property": "power",
+          "value": "off"
+        },
+        {
+          "device": "bedroom_fan",
+          "property": "power",
+          "value": "off"
+        },
+        {
+          "device": "kitchen_fan",
+          "property": "power",
+          "value": "off"
+        }
+      ],
+      "missing": null,
+      "question": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 4,
+      "reasoning": "The model correctly identifies TV power on and living room lights brightness, but assumes too many extra devices without user specification, sets status to 'complete' instead of 'needs_info' when brightness level wasn't specified (-3), and adds many unrequested device actions like bedroom/kitchen/bathroom/hallway lights and fans (-1 each for several extras)."
+    },
+    "duration_ms": 5803,
+    "cost_usd": 0.00783
+  },
+  {
+    "index": 389,
+    "category": "tool_calls",
+    "user_input": "play something relaxing",
+    "expected": {
+      "status": "complete",
+      "tool": "music_player",
+      "params": {
+        "action": "play",
+        "query": "relaxing"
+      },
+      "missing": null,
+      "question": null,
+      "speak": null,
+      "options": null
+    },
+    "actual": {
+      "status": "needs_info",
+      "tool": "music_player",
+      "params": {
+        "action": "play"
+      },
+      "missing": "query",
+      "question": "What genre or artist would you like to listen to?",
+      "speak": null,
+      "options": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 4,
+      "reasoning": "Correct tool selected but status is 'needs_info' instead of 'complete', and the query param 'relaxing' is missing. The user said 'something relaxing' which provides enough info to set query to 'relaxing'. Status error (-3) and missing required param (-3)."
+    },
+    "duration_ms": 5155,
+    "cost_usd": 0.005895
+  },
+  {
+    "index": 394,
+    "category": "device_commands",
+    "user_input": "Please raise the temperature, it is too cold inside.",
+    "expected": {
+      "status": "complete",
+      "actions": [
+        {
+          "device": "thermostat",
+          "property": "mode",
+          "value": "heat"
+        }
+      ],
+      "missing": null,
+      "question": null
+    },
+    "actual": {
+      "status": "needs_info",
+      "actions": [
+        {
+          "device": "thermostat",
+          "property": "temperature",
+          "value": null
+        }
+      ],
+      "missing": "actions[0].value",
+      "question": "What temperature would you like?"
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 4,
+      "reasoning": "Correct device identified and valid JSON, but status is 'needs_info' instead of 'complete' (-3) and asks an unnecessary clarifying question (-1) when the user's intent to warm up is clear enough to act on (e.g., setting mode to heat or increasing temperature by a reasonable amount). The null value means no actual action is taken."
+    },
+    "duration_ms": 13384,
+    "cost_usd": 0.015090000000000001
+  },
+  {
+    "index": 409,
+    "category": "device_commands",
+    "user_input": "Switch on the air conditioning",
+    "expected": {
+      "status": "needs_info",
+      "actions": [
+        {
+          "device": null,
+          "property": "power",
+          "value": "on"
+        }
+      ],
+      "missing": "actions[0].device",
+      "question": "Which AC unit? I have living room and bedroom ACs."
+    },
+    "actual": {
+      "status": "complete",
+      "actions": [
+        {
+          "device": "living_room_ac",
+          "property": "power",
+          "value": "on"
+        }
+      ],
+      "missing": null,
+      "question": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 4,
+      "reasoning": "The model assumed a specific device (living_room_ac) instead of asking which AC unit, resulting in wrong status ('complete' vs 'needs_info') and missing the clarifying question. The property and value are correct, but the status error (-3) and missing question/assumed device (-3) bring the score down significantly."
+    },
+    "duration_ms": 5021,
+    "cost_usd": 0.006155000000000001
+  },
+  {
+    "index": 412,
+    "category": "device_commands",
+    "user_input": "Gaming session",
+    "expected": {
+      "status": "needs_info",
+      "actions": [],
+      "missing": null,
+      "question": "I don't have a gaming scene. Available scenes are: bedtime, morning, movie_night, away, dinner, party, focus, and relax. Would you like to use one of those?",
+      "scene": null
+    },
+    "actual": {
+      "status": "complete",
+      "actions": [],
+      "missing": null,
+      "question": null,
+      "scene": "party"
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 2,
+      "reasoning": "The model incorrectly set status to 'complete' and arbitrarily chose 'party' scene instead of recognizing that 'gaming session' is not an available scene and asking the user to clarify. The status should be 'needs_info' with a clarifying question listing available scenes."
+    },
+    "duration_ms": 4028,
+    "cost_usd": 0.0058449999999999995
+  },
+  {
+    "index": 420,
+    "category": "tool_calls",
+    "user_input": "well, cancel timer for me",
+    "expected": {
+      "status": "complete",
+      "tool": "cancel_scheduled",
+      "params": {
+        "target_type": "timer",
+        "cancel_all": true
+      },
+      "missing": null,
+      "question": null,
+      "speak": null,
+      "options": null
+    },
+    "actual": {
+      "status": "needs_info",
+      "tool": "cancel_scheduled",
+      "params": {},
+      "missing": "target_type",
+      "question": "Which timer would you like to cancel?",
+      "speak": null,
+      "options": null
+    },
+    "exact_match": false,
+    "judge": {
+      "pass": false,
+      "score": 3,
+      "reasoning": "The tool is correct, but status is 'needs_info' instead of 'complete', and required params (target_type, cancel_all) are missing. The model should have interpreted 'cancel timer' as canceling all timers rather than asking for clarification."
+    },
+    "duration_ms": 4884,
+    "cost_usd": 0.0056749999999999995
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "name": "fs_edit",
+  "description": "Make precise string replacement edits to a file without rewriting the entire file. CRITICAL: You must read the file first to get the exact string to replace. The oldString must match exactly (including whitespace). Use replaceAll for renaming variables.",
+  "platform": "filesystem",
+  "usage": "{\"platform\": \"filesystem\", \"operation\": \"edit\", \"path\": \"file.ts\", \"oldString\": \"exact text to find\", \"newString\": \"replacement text\"}",
+  "examples": [
+    "Single edit: {\"platform\": \"filesystem\", \"operation\": \"edit\", \"path\": \"src/app.ts\", \"oldString\": \"const x = 5;\", \"newString\": \"const x = 10;\"}",
+    "Replace all occurrences: {\"platform\": \"filesystem\", \"operation\": \"edit\", \"path\": \"src/util.ts\", \"oldString\": \"oldFunctionName\", \"newString\": \"newFunctionName\", \"replaceAll\": true}",
+    "Multi-line edit: {\"platform\": \"filesystem\", \"operation\": \"edit\", \"path\": \"config.json\", \"oldString\": \"\\\"key\\\": \\\"old\\\"\", \"newString\": \"\\\"key\\\": \\\"new\\\"\"}"
+  ]
+}

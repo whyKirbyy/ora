@@ -1,0 +1,11 @@
+{
+  "name": "fs_glob",
+  "description": "Find files matching a glob pattern. Supports * (any chars), ** (recursive), ? (single char). Results sorted by modification time (most recent first). Excludes node_modules, .git, dist by default.",
+  "platform": "filesystem",
+  "usage": "{\"platform\": \"filesystem\", \"operation\": \"glob\", \"pattern\": \"**/*.ts\", \"path\": \"src\"}",
+  "examples": [
+    "Find all TypeScript files: {\"platform\": \"filesystem\", \"operation\": \"glob\", \"pattern\": \"**/*.ts\"}",
+    "Find all JSON in src: {\"platform\": \"filesystem\", \"operation\": \"glob\", \"pattern\": \"*.json\", \"path\": \"src\"}",
+    "Find test files: {\"platform\": \"filesystem\", \"operation\": \"glob\", \"pattern\": \"**/*.test.ts\"}"
+  ]
+}

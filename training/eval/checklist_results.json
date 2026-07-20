@@ -1,0 +1,139 @@
+{
+  "total_tests": 124,
+  "json_failures": 0,
+  "invariance": {
+    "total": 92,
+    "passed": 86,
+    "pass_rate": 93.47826086956522
+  },
+  "directional": {
+    "total": 32,
+    "passed": 32,
+    "pass_rate": 100.0
+  },
+  "by_category": {
+    "tool_calls": {
+      "invariance_total": 40,
+      "invariance_passed": 39,
+      "invariance_pct": 97.5,
+      "directional_total": 12,
+      "directional_passed": 12,
+      "directional_pct": 100.0
+    },
+    "device_commands": {
+      "invariance_total": 30,
+      "invariance_passed": 26,
+      "invariance_pct": 86.66666666666667,
+      "directional_total": 15,
+      "directional_passed": 15,
+      "directional_pct": 100.0
+    },
+    "conversation": {
+      "invariance_total": 22,
+      "invariance_passed": 21,
+      "invariance_pct": 95.45454545454545,
+      "directional_total": 5,
+      "directional_passed": 5,
+      "directional_pct": 100.0
+    }
+  },
+  "avg_time_per_pair_s": 4.067429119540799,
+  "total_time_s": 504.3612108230591,
+  "failures": [
+    {
+      "test_id": "inv_tool_014b",
+      "test_type": "invariance",
+      "category": "tool_calls",
+      "description": "Division casual paraphrase",
+      "input_a": "What is 500 divided by 8",
+      "input_b": "500 over 8 please",
+      "field_results": {
+        "tool": {
+          "match": false,
+          "a": "calculator",
+          "b": "unit_converter"
+        },
+        "params.expression": {
+          "match": false,
+          "a": "500 / 8",
+          "b": null
+        }
+      }
+    },
+    {
+      "test_id": "inv_device_002a",
+      "test_type": "invariance",
+      "category": "device_commands",
+      "description": "Lock door paraphrase",
+      "input_a": "Lock the front door",
+      "input_b": "Can you lock up the front door?",
+      "field_results": {
+        "status": {
+          "match": false,
+          "a": "complete",
+          "b": "needs_confirmation"
+        }
+      }
+    },
+    {
+      "test_id": "inv_device_002b",
+      "test_type": "invariance",
+      "category": "device_commands",
+      "description": "Lock door indirect paraphrase",
+      "input_a": "Lock the front door",
+      "input_b": "Make sure the front door is locked",
+      "field_results": {
+        "status": {
+          "match": false,
+          "a": "complete",
+          "b": "needs_confirmation"
+        }
+      }
+    },
+    {
+      "test_id": "inv_device_003a",
+      "test_type": "invariance",
+      "category": "device_commands",
+      "description": "Thermostat temperature paraphrase",
+      "input_a": "Set the thermostat to 72",
+      "input_b": "Change thermostat temperature to 72",
+      "field_results": {
+        "actions[0].value": {
+          "match": false,
+          "a": 22,
+          "b": 25
+        }
+      }
+    },
+    {
+      "test_id": "inv_device_003b",
+      "test_type": "invariance",
+      "category": "device_commands",
+      "description": "Thermostat temperature terse paraphrase",
+      "input_a": "Set the thermostat to 72",
+      "input_b": "Thermostat 72 degrees please",
+      "field_results": {
+        "actions[0].value": {
+          "match": false,
+          "a": 22,
+          "b": 25
+        }
+      }
+    },
+    {
+      "test_id": "inv_conv_006a",
+      "test_type": "invariance",
+      "category": "conversation",
+      "description": "Art trivia paraphrase",
+      "input_a": "Who painted the Mona Lisa?",
+      "input_b": "Who is the artist behind the Mona Lisa?",
+      "field_results": {
+        "continue_conversation": {
+          "match": false,
+          "a": false,
+          "b": true
+        }
+      }
+    }
+  ]
+}

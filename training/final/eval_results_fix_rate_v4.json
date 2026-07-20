@@ -1,0 +1,22 @@
+{
+  "fix_results": {
+    "total": 62,
+    "fixed": 0,
+    "still_failing": 62,
+    "regressed": 0
+  },
+  "by_category": {
+    "conversation": {
+      "total": 24,
+      "fixed": 0
+    },
+    "tool_calls": {
+      "total": 22,
+      "fixed": 0
+    },
+    "device_commands": {
+      "total": 16,
+      "fixed": 0
+    }
+  }
+}

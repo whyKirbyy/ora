@@ -1,0 +1,20 @@
+{"status": "complete", "tool": "calculator", "params": {"expression": "50 / 4"}, "missing": null, "question": null, "speak": null}
+{"status": "complete", "tool": "calculator", "params": {"expression": "12^2"}, "missing": null, "question": null, "speak": null}
+{"status": "complete", "tool": "calculator", "params": {"expression": "(15 + 5) * 3"}, "missing": null, "question": null, "speak": null}
+{"status": "complete", "tool": "timer", "params": {"duration": "45 seconds"}, "missing": null, "question": null, "speak": null}
+{"status": "complete", "tool": "timer", "params": {"duration": "10 minutes", "label": "eggs"}, "missing": null, "question": null, "speak": null}
+{"status": "needs_info", "tool": "timer", "params": {}, "missing": "duration", "question": "How much time do you need?", "speak": null}
+{"status": "complete", "tool": "alarm", "params": {"time": "22:00"}, "missing": null, "question": null, "speak": null, "options": null}
+{"status": "complete", "tool": "alarm", "params": {"time": "tomorrow at 14:30", "label": "meeting"}, "missing": null, "question": null, "speak": null, "options": null}
+{"status": "needs_confirmation", "tool": "alarm", "params": {"time": null}, "missing": null, "question": "Do you want that for 8 AM or 8 PM?", "speak": null, "options": ["08:00", "20:00"]}
+{"status": "complete", "tool": "unit_converter", "params": {"value": 5, "from_unit": "feet", "to_unit": "inches"}, "missing": null, "question": null, "speak": null}
+{"status": "complete", "tool": "unit_converter", "params": {"value": 25, "from_unit": "Celsius", "to_unit": "Fahrenheit"}, "missing": null, "question": null, "speak": null}
+{"status": "complete", "tool": "unit_converter", "params": {"value": 2, "from_unit": "kg", "to_unit": "lbs"}, "missing": null, "question": null, "speak": null}
+{"status": "complete", "tool": "unit_converter", "params": {"value": 3, "from_unit": "liters", "to_unit": "gallons"}, "missing": null, "question": null, "speak": null}
+{"status": "complete", "tool": "list_timers", "params": {}, "missing": null, "question": null, "speak": null}
+{"status": "complete", "tool": "list_alarms", "params": {}, "missing": null, "question": null, "speak": null}
+{"status": "complete", "tool": "cancel_scheduled", "params": {"target_type": "timer", "label": "laundry"}, "missing": null, "question": null, "speak": null}
+{"status": "complete", "tool": "cancel_scheduled", "params": {"target_type": "alarm", "cancel_all": true}, "missing": null, "question": null, "speak": null}
+{"status": "needs_info", "tool": "cancel_scheduled", "params": {}, "missing": "target_type", "question": "Should I cancel a timer or an alarm?", "speak": null}
+{"status": "complete", "tool": "tool_help", "params": {"specific_tool": "alarm"}, "missing": null, "question": null, "speak": null}
+{"status": "error", "tool": null, "params": {}, "missing": null, "question": null, "speak": "I can't tell jokes right now. I can help with calculations, timers, alarms, and unit conversions."}

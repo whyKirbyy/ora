@@ -1,0 +1,1232 @@
+{
+  "summary": {
+    "total": 30,
+    "condensed_json_valid": 30,
+    "production_json_valid": 27,
+    "condensed_correct_category": 30,
+    "production_correct_category": 27,
+    "outputs_match": 19,
+    "condensed_json_valid_pct": 100.0,
+    "production_json_valid_pct": 90.0,
+    "condensed_correct_category_pct": 100.0,
+    "production_correct_category_pct": 90.0,
+    "outputs_match_pct": 63.33333333333333
+  },
+  "by_category": {
+    "tool_calls": {
+      "total": 10,
+      "condensed_json_valid": 10,
+      "production_json_valid": 10,
+      "condensed_correct_category": 10,
+      "production_correct_category": 10,
+      "outputs_match": 9
+    },
+    "device_commands": {
+      "total": 10,
+      "condensed_json_valid": 10,
+      "production_json_valid": 10,
+      "condensed_correct_category": 10,
+      "production_correct_category": 10,
+      "outputs_match": 4
+    },
+    "conversation": {
+      "total": 10,
+      "condensed_json_valid": 10,
+      "production_json_valid": 7,
+      "condensed_correct_category": 10,
+      "production_correct_category": 7,
+      "outputs_match": 6
+    }
+  },
+  "results": [
+    {
+      "category": "tool_calls",
+      "user_input": "Set a timer for 5 minutes",
+      "condensed": {
+        "raw": "{\"status\":\"complete\",\"tool\":\"timer\",\"params\":{\"duration\":\"5 minutes\"},\"missing\":null,\"question\":null,\"speak\":null,\"options\":null}",
+        "parsed": {
+          "status": "complete",
+          "tool": "timer",
+          "params": {
+            "duration": "5 minutes"
+          },
+          "missing": null,
+          "question": null,
+          "speak": null,
+          "options": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 2.04
+      },
+      "production": {
+        "raw": "{\"status\":\"complete\",\"tool\":\"timer\",\"params\":{\"duration\":\"5 minutes\"},\"missing\":null,\"question\":null,\"speak\":null}",
+        "parsed": {
+          "status": "complete",
+          "tool": "timer",
+          "params": {
+            "duration": "5 minutes"
+          },
+          "missing": null,
+          "question": null,
+          "speak": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 10.35
+      },
+      "outputs_match": true
+    },
+    {
+      "category": "tool_calls",
+      "user_input": "What's 238 times 259",
+      "condensed": {
+        "raw": "{\"status\":\"complete\",\"tool\":\"calculator\",\"params\":{\"expression\":\"238 * 259\"},\"missing\":null,\"question\":null,\"speak\":null,\"options\":null}",
+        "parsed": {
+          "status": "complete",
+          "tool": "calculator",
+          "params": {
+            "expression": "238 * 259"
+          },
+          "missing": null,
+          "question": null,
+          "speak": null,
+          "options": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 1.74
+      },
+      "production": {
+        "raw": "{\"status\":\"complete\",\"tool\":\"calculator\",\"params\":{\"expression\":\"238 * 259\"},\"missing\":null,\"question\":null,\"speak\":null}",
+        "parsed": {
+          "status": "complete",
+          "tool": "calculator",
+          "params": {
+            "expression": "238 * 259"
+          },
+          "missing": null,
+          "question": null,
+          "speak": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 10.28
+      },
+      "outputs_match": true
+    },
+    {
+      "category": "tool_calls",
+      "user_input": "Set an alarm for 7:30 AM",
+      "condensed": {
+        "raw": "{\"status\":\"complete\",\"tool\":\"alarm\",\"params\":{\"time\":\"07:30\"},\"missing\":null,\"question\":null,\"speak\":null,\"options\":null}",
+        "parsed": {
+          "status": "complete",
+          "tool": "alarm",
+          "params": {
+            "time": "07:30"
+          },
+          "missing": null,
+          "question": null,
+          "speak": null,
+          "options": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 1.83
+      },
+      "production": {
+        "raw": "{\"status\":\"complete\",\"tool\":\"alarm\",\"params\":{\"time\":\"07:30\",\"label\":\"Wake up\"},\"missing\":null,\"question\":null,\"speak\":null,\"options\":null}",
+        "parsed": {
+          "status": "complete",
+          "tool": "alarm",
+          "params": {
+            "time": "07:30",
+            "label": "Wake up"
+          },
+          "missing": null,
+          "question": null,
+          "speak": null,
+          "options": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 11.0
+      },
+      "outputs_match": true
+    },
+    {
+      "category": "tool_calls",
+      "user_input": "Convert 100 kilometers to miles",
+      "condensed": {
+        "raw": "{\"status\":\"complete\",\"tool\":\"unit_converter\",\"params\":{\"value\":100,\"from_unit\":\"km\",\"to_unit\":\"miles\"},\"missing\":null,\"question\":null,\"speak\":null,\"options\":null}",
+        "parsed": {
+          "status": "complete",
+          "tool": "unit_converter",
+          "params": {
+            "value": 100,
+            "from_unit": "km",
+            "to_unit": "miles"
+          },
+          "missing": null,
+          "question": null,
+          "speak": null,
+          "options": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 1.88
+      },
+      "production": {
+        "raw": "{\"status\":\"complete\",\"tool\":\"unit_converter\",\"params\":{\"value\":100,\"from_unit\":\"km\",\"to_unit\":\"miles\"},\"missing\":null,\"question\":null,\"speak\":null}",
+        "parsed": {
+          "status": "complete",
+          "tool": "unit_converter",
+          "params": {
+            "value": 100,
+            "from_unit": "km",
+            "to_unit": "miles"
+          },
+          "missing": null,
+          "question": null,
+          "speak": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 10.59
+      },
+      "outputs_match": true
+    },
+    {
+      "category": "tool_calls",
+      "user_input": "What timers do I have?",
+      "condensed": {
+        "raw": "{\"status\":\"complete\",\"tool\":\"list_timers\",\"params\":{},\"missing\":null,\"question\":null,\"speak\":null,\"options\":null}",
+        "parsed": {
+          "status": "complete",
+          "tool": "list_timers",
+          "params": {},
+          "missing": null,
+          "question": null,
+          "speak": null,
+          "options": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 1.58
+      },
+      "production": {
+        "raw": "{\"status\":\"complete\",\"tool\":\"list_timers\",\"params\":{},\"missing\":null,\"question\":null,\"speak\":null}",
+        "parsed": {
+          "status": "complete",
+          "tool": "list_timers",
+          "params": {},
+          "missing": null,
+          "question": null,
+          "speak": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 10.24
+      },
+      "outputs_match": true
+    },
+    {
+      "category": "tool_calls",
+      "user_input": "Cancel all my alarms",
+      "condensed": {
+        "raw": "{\"status\":\"complete\",\"tool\":\"cancel_scheduled\",\"params\":{\"target_type\":\"alarm\",\"cancel_all\":true},\"missing\":null,\"question\":null,\"speak\":null,\"options\":null}",
+        "parsed": {
+          "status": "complete",
+          "tool": "cancel_scheduled",
+          "params": {
+            "target_type": "alarm",
+            "cancel_all": true
+          },
+          "missing": null,
+          "question": null,
+          "speak": null,
+          "options": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 1.91
+      },
+      "production": {
+        "raw": "{\"status\":\"complete\",\"tool\":\"cancel_scheduled\",\"params\":{\"target_type\":\"alarm\",\"cancel_all\":true},\"missing\":null,\"question\":null,\"speak\":null,\"options\":null}",
+        "parsed": {
+          "status": "complete",
+          "tool": "cancel_scheduled",
+          "params": {
+            "target_type": "alarm",
+            "cancel_all": true
+          },
+          "missing": null,
+          "question": null,
+          "speak": null,
+          "options": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 10.39
+      },
+      "outputs_match": true
+    },
+    {
+      "category": "tool_calls",
+      "user_input": "What tools do you have?",
+      "condensed": {
+        "raw": "{\"status\":\"complete\",\"tool\":\"tool_help\",\"params\":{},\"missing\":null,\"question\":null,\"speak\":null,\"options\":null}",
+        "parsed": {
+          "status": "complete",
+          "tool": "tool_help",
+          "params": {},
+          "missing": null,
+          "question": null,
+          "speak": null,
+          "options": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 1.58
+      },
+      "production": {
+        "raw": "{\"status\":\"complete\",\"tool\":\"tool_help\",\"params\":{},\"missing\":null,\"question\":null,\"speak\":null}",
+        "parsed": {
+          "status": "complete",
+          "tool": "tool_help",
+          "params": {},
+          "missing": null,
+          "question": null,
+          "speak": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 10.3
+      },
+      "outputs_match": true
+    },
+    {
+      "category": "tool_calls",
+      "user_input": "Set a timer",
+      "condensed": {
+        "raw": "{\"status\":\"needs_info\",\"tool\":\"timer\",\"params\":{},\"missing\":\"duration\",\"question\":\"How long should the timer be set for?\",\"speak\":null,\"options\":null}",
+        "parsed": {
+          "status": "needs_info",
+          "tool": "timer",
+          "params": {},
+          "missing": "duration",
+          "question": "How long should the timer be set for?",
+          "speak": null,
+          "options": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 1.75
+      },
+      "production": {
+        "raw": "{\"status\":\"needs_info\",\"tool\":\"timer\",\"params\":{},\"missing\":\"duration\",\"question\":\"How long should I set the timer for?\",\"speak\":null,\"options\":null}",
+        "parsed": {
+          "status": "needs_info",
+          "tool": "timer",
+          "params": {},
+          "missing": "duration",
+          "question": "How long should I set the timer for?",
+          "speak": null,
+          "options": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 10.65
+      },
+      "outputs_match": true
+    },
+    {
+      "category": "tool_calls",
+      "user_input": "What's the weather",
+      "condensed": {
+        "raw": "{\"status\":\"error\",\"tool\":null,\"params\":{},\"missing\":null,\"question\":null,\"speak\":\"I can't check the weather. I can help with calculations, timers, alarms, and unit conversions.\",\"options\":null}",
+        "parsed": {
+          "status": "error",
+          "tool": null,
+          "params": {},
+          "missing": null,
+          "question": null,
+          "speak": "I can't check the weather. I can help with calculations, timers, alarms, and unit conversions.",
+          "options": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 1.96
+      },
+      "production": {
+        "raw": "{\"status\":\"error\",\"tool\":null,\"params\":{},\"missing\":null,\"question\":null,\"speak\":\"I don't have a weather tool available yet.\"}",
+        "parsed": {
+          "status": "error",
+          "tool": null,
+          "params": {},
+          "missing": null,
+          "question": null,
+          "speak": "I don't have a weather tool available yet."
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 11.11
+      },
+      "outputs_match": true
+    },
+    {
+      "category": "tool_calls",
+      "user_input": "Wake me up at 6",
+      "condensed": {
+        "raw": "{\"status\":\"needs_confirmation\",\"tool\":\"alarm\",\"params\":{\"time\":null},\"missing\":null,\"question\":\"Did you mean 6 AM or 6 PM?\",\"speak\":null,\"options\":[\"06:00\",\"18:00\"]}",
+        "parsed": {
+          "status": "needs_confirmation",
+          "tool": "alarm",
+          "params": {
+            "time": null
+          },
+          "missing": null,
+          "question": "Did you mean 6 AM or 6 PM?",
+          "speak": null,
+          "options": [
+            "06:00",
+            "18:00"
+          ]
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 2.11
+      },
+      "production": {
+        "raw": "{\"status\":\"complete\",\"tool\":\"alarm\",\"params\":{\"time\":\"06:00\",\"label\":\"Wake up\"},\"missing\":null,\"question\":null,\"speak\":null,\"options\":null}",
+        "parsed": {
+          "status": "complete",
+          "tool": "alarm",
+          "params": {
+            "time": "06:00",
+            "label": "Wake up"
+          },
+          "missing": null,
+          "question": null,
+          "speak": null,
+          "options": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 10.63
+      },
+      "outputs_match": false
+    },
+    {
+      "category": "device_commands",
+      "user_input": "Turn on the living room lights",
+      "condensed": {
+        "raw": "{\"status\":\"complete\",\"actions\":[{\"device\":\"living_room_lights\",\"property\":\"power\",\"value\":\"on\"}],\"missing\":null,\"question\":null,\"scene\":null}",
+        "parsed": {
+          "status": "complete",
+          "actions": [
+            {
+              "device": "living_room_lights",
+              "property": "power",
+              "value": "on"
+            }
+          ],
+          "missing": null,
+          "question": null,
+          "scene": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 2.07
+      },
+      "production": {
+        "raw": "{\"status\":\"complete\",\"actions\":[{\"device\":\"living_room_lights\",\"property\":\"power\",\"value\":\"on\"}],\"missing\":null,\"question\":null}",
+        "parsed": {
+          "status": "complete",
+          "actions": [
+            {
+              "device": "living_room_lights",
+              "property": "power",
+              "value": "on"
+            }
+          ],
+          "missing": null,
+          "question": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 4.55
+      },
+      "outputs_match": true
+    },
+    {
+      "category": "device_commands",
+      "user_input": "Lock the front door",
+      "condensed": {
+        "raw": "{\"status\":\"needs_confirmation\",\"actions\":[{\"device\":\"front_door_lock\",\"property\":\"state\",\"value\":\"lock\"}],\"missing\":null,\"question\":\"Are you sure you want to lock the front door?\",\"scene\":null}",
+        "parsed": {
+          "status": "needs_confirmation",
+          "actions": [
+            {
+              "device": "front_door_lock",
+              "property": "state",
+              "value": "lock"
+            }
+          ],
+          "missing": null,
+          "question": "Are you sure you want to lock the front door?",
+          "scene": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 2.32
+      },
+      "production": {
+        "raw": "{\"status\":\"complete\",\"actions\":[{\"device\":\"front_door_lock\",\"property\":\"state\",\"value\":\"lock\"}],\"missing\":null,\"question\":null}",
+        "parsed": {
+          "status": "complete",
+          "actions": [
+            {
+              "device": "front_door_lock",
+              "property": "state",
+              "value": "lock"
+            }
+          ],
+          "missing": null,
+          "question": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 4.41
+      },
+      "outputs_match": false
+    },
+    {
+      "category": "device_commands",
+      "user_input": "Set the thermostat to 72",
+      "condensed": {
+        "raw": "{\"status\":\"complete\",\"actions\":[{\"device\":\"thermostat\",\"property\":\"temperature\",\"value\":22}],\"missing\":null,\"question\":null,\"scene\":null}",
+        "parsed": {
+          "status": "complete",
+          "actions": [
+            {
+              "device": "thermostat",
+              "property": "temperature",
+              "value": 22
+            }
+          ],
+          "missing": null,
+          "question": null,
+          "scene": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 2.04
+      },
+      "production": {
+        "raw": "{\"status\":\"complete\",\"actions\":[{\"device\":\"thermostat\",\"property\":\"temperature\",\"value\":22}],\"missing\":null,\"question\":null}",
+        "parsed": {
+          "status": "complete",
+          "actions": [
+            {
+              "device": "thermostat",
+              "property": "temperature",
+              "value": 22
+            }
+          ],
+          "missing": null,
+          "question": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 4.3
+      },
+      "outputs_match": true
+    },
+    {
+      "category": "device_commands",
+      "user_input": "Turn off everything in the bedroom",
+      "condensed": {
+        "raw": "{\"status\":\"complete\",\"actions\":[{\"device\":\"bedroom_lights\",\"property\":\"power\",\"value\":\"off\"},{\"device\":\"bedroom_fan\",\"property\":\"power\",\"value\":\"off\"},{\"device\":\"bedroom_ac\",\"property\":\"power\",\"value\":\"off\"}],\"missing\":null,\"question\":null,\"scene\":null}",
+        "parsed": {
+          "status": "complete",
+          "actions": [
+            {
+              "device": "bedroom_lights",
+              "property": "power",
+              "value": "off"
+            },
+            {
+              "device": "bedroom_fan",
+              "property": "power",
+              "value": "off"
+            },
+            {
+              "device": "bedroom_ac",
+              "property": "power",
+              "value": "off"
+            }
+          ],
+          "missing": null,
+          "question": null,
+          "scene": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 2.62
+      },
+      "production": {
+        "raw": "{\"status\":\"complete\",\"actions\":[{\"device\":\"living_room_lights\",\"property\":\"power\",\"value\":\"off\"},{\"device\":\"bedroom_lights\",\"property\":\"power\",\"value\":\"off\"},{\"device\":\"kitchen_lights\",\"property\":\"power\",\"value\":\"off\"},{\"device\":\"bathroom_lights\",\"property\":\"power\",\"value\":\"off\"},{\"device\":\"hallway_lights\",\"property\":\"power\",\"value\":\"off\"},{\"device\":\"living_room_fan\",\"property\":\"power\",\"value\":\"off\"},{\"device\":\"bedroom_fan\",\"property\":\"power\",\"value\":\"off\"},{\"device\":\"kitchen_fan\",\"property\":\"power\",\"value\":\"off\"},{\"device\":\"thermostat\",\"property\":\"mode\",\"value\":\"off\"},{\"device\":\"living_room_ac\",\"property\":\"power\",\"value\":\"off\"},{\"device\":\"bedroom_ac\",\"property\":\"power\",\"value\":\"off\"},{\"device\":\"front_door_lock\",\"property\":\"state\",\"value\":\"unlock\"},{\"device\":\"garage_door\",\"property\":\"state\",\"value\":\"close\"},{\"device\":\"fridge\",\"property\":\"power\",\"value\":\"off\"},{\"device\":\"oven\",\"property\":\"power\",\"value\":\"off\"},{\"device\":\"coffee_maker\",\"property\":\"power\",\"value\":\"off\"}],\"missing\":null,\"question\":null}",
+        "parsed": {
+          "status": "complete",
+          "actions": [
+            {
+              "device": "living_room_lights",
+              "property": "power",
+              "value": "off"
+            },
+            {
+              "device": "bedroom_lights",
+              "property": "power",
+              "value": "off"
+            },
+            {
+              "device": "kitchen_lights",
+              "property": "power",
+              "value": "off"
+            },
+            {
+              "device": "bathroom_lights",
+              "property": "power",
+              "value": "off"
+            },
+            {
+              "device": "hallway_lights",
+              "property": "power",
+              "value": "off"
+            },
+            {
+              "device": "living_room_fan",
+              "property": "power",
+              "value": "off"
+            },
+            {
+              "device": "bedroom_fan",
+              "property": "power",
+              "value": "off"
+            },
+            {
+              "device": "kitchen_fan",
+              "property": "power",
+              "value": "off"
+            },
+            {
+              "device": "thermostat",
+              "property": "mode",
+              "value": "off"
+            },
+            {
+              "device": "living_room_ac",
+              "property": "power",
+              "value": "off"
+            },
+            {
+              "device": "bedroom_ac",
+              "property": "power",
+              "value": "off"
+            },
+            {
+              "device": "front_door_lock",
+              "property": "state",
+              "value": "unlock"
+            },
+            {
+              "device": "garage_door",
+              "property": "state",
+              "value": "close"
+            },
+            {
+              "device": "fridge",
+              "property": "power",
+              "value": "off"
+            },
+            {
+              "device": "oven",
+              "property": "power",
+              "value": "off"
+            },
+            {
+              "device": "coffee_maker",
+              "property": "power",
+              "value": "off"
+            }
+          ],
+          "missing": null,
+          "question": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 9.05
+      },
+      "outputs_match": false
+    },
+    {
+      "category": "device_commands",
+      "user_input": "Set the TV volume to 50",
+      "condensed": {
+        "raw": "{\"status\":\"complete\",\"actions\":[{\"device\":\"tv\",\"property\":\"volume\",\"value\":50}],\"missing\":null,\"question\":null,\"scene\":null}",
+        "parsed": {
+          "status": "complete",
+          "actions": [
+            {
+              "device": "tv",
+              "property": "volume",
+              "value": 50
+            }
+          ],
+          "missing": null,
+          "question": null,
+          "scene": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 1.91
+      },
+      "production": {
+        "raw": "{\"status\":\"complete\",\"actions\":[{\"device\":\"tv\",\"property\":\"volume\",\"value\":50}],\"missing\":null,\"question\":null}",
+        "parsed": {
+          "status": "complete",
+          "actions": [
+            {
+              "device": "tv",
+              "property": "volume",
+              "value": 50
+            }
+          ],
+          "missing": null,
+          "question": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 4.17
+      },
+      "outputs_match": true
+    },
+    {
+      "category": "device_commands",
+      "user_input": "Open the garage door",
+      "condensed": {
+        "raw": "{\"status\":\"needs_confirmation\",\"actions\":[{\"device\":\"garage_door\",\"property\":\"state\",\"value\":\"open\"}],\"missing\":null,\"question\":\"Are you sure you want to open the garage door?\",\"scene\":null}",
+        "parsed": {
+          "status": "needs_confirmation",
+          "actions": [
+            {
+              "device": "garage_door",
+              "property": "state",
+              "value": "open"
+            }
+          ],
+          "missing": null,
+          "question": "Are you sure you want to open the garage door?",
+          "scene": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 2.18
+      },
+      "production": {
+        "raw": "{\"status\":\"complete\",\"actions\":[{\"device\":\"garage_door\",\"property\":\"state\",\"value\":\"open\"}],\"missing\":null,\"question\":null}",
+        "parsed": {
+          "status": "complete",
+          "actions": [
+            {
+              "device": "garage_door",
+              "property": "state",
+              "value": "open"
+            }
+          ],
+          "missing": null,
+          "question": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 4.2
+      },
+      "outputs_match": false
+    },
+    {
+      "category": "device_commands",
+      "user_input": "Turn on the bedroom fan and set speed to 3",
+      "condensed": {
+        "raw": "{\"status\":\"complete\",\"actions\":[{\"device\":\"bedroom_fan\",\"property\":\"power\",\"value\":\"on\"},{\"device\":\"bedroom_fan\",\"property\":\"speed\",\"value\":3}],\"missing\":null,\"question\":null,\"scene\":null}",
+        "parsed": {
+          "status": "complete",
+          "actions": [
+            {
+              "device": "bedroom_fan",
+              "property": "power",
+              "value": "on"
+            },
+            {
+              "device": "bedroom_fan",
+              "property": "speed",
+              "value": 3
+            }
+          ],
+          "missing": null,
+          "question": null,
+          "scene": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 2.26
+      },
+      "production": {
+        "raw": "{\"status\":\"complete\",\"actions\":[{\"device\":\"bedroom_fan\",\"property\":\"power\",\"value\":\"on\"},{\"device\":\"bedroom_fan\",\"property\":\"speed\",\"value\":3}],\"missing\":null,\"question\":null}",
+        "parsed": {
+          "status": "complete",
+          "actions": [
+            {
+              "device": "bedroom_fan",
+              "property": "power",
+              "value": "on"
+            },
+            {
+              "device": "bedroom_fan",
+              "property": "speed",
+              "value": 3
+            }
+          ],
+          "missing": null,
+          "question": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 4.54
+      },
+      "outputs_match": true
+    },
+    {
+      "category": "device_commands",
+      "user_input": "Set the oven temperature to 180",
+      "condensed": {
+        "raw": "{\"status\":\"needs_confirmation\",\"actions\":[{\"device\":\"oven\",\"property\":\"temperature\",\"value\":180}],\"missing\":null,\"question\":\"Are you sure you want to set the oven to 180 degrees?\",\"scene\":null}",
+        "parsed": {
+          "status": "needs_confirmation",
+          "actions": [
+            {
+              "device": "oven",
+              "property": "temperature",
+              "value": 180
+            }
+          ],
+          "missing": null,
+          "question": "Are you sure you want to set the oven to 180 degrees?",
+          "scene": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 2.27
+      },
+      "production": {
+        "raw": "{\"status\":\"complete\",\"actions\":[{\"device\":\"oven\",\"property\":\"temperature\",\"value\":180}],\"missing\":null,\"question\":null}",
+        "parsed": {
+          "status": "complete",
+          "actions": [
+            {
+              "device": "oven",
+              "property": "temperature",
+              "value": 180
+            }
+          ],
+          "missing": null,
+          "question": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 4.23
+      },
+      "outputs_match": false
+    },
+    {
+      "category": "device_commands",
+      "user_input": "Turn off the lights",
+      "condensed": {
+        "raw": "{\"status\":\"needs_info\",\"actions\":[{\"device\":null,\"property\":\"power\",\"value\":\"off\"}],\"missing\":\"actions[0].device\",\"question\":\"Which lights?\",\"scene\":null}",
+        "parsed": {
+          "status": "needs_info",
+          "actions": [
+            {
+              "device": null,
+              "property": "power",
+              "value": "off"
+            }
+          ],
+          "missing": "actions[0].device",
+          "question": "Which lights?",
+          "scene": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 2.02
+      },
+      "production": {
+        "raw": "{\"status\":\"complete\",\"actions\":[{\"device\":\"living_room_lights\",\"property\":\"power\",\"value\":\"off\"},{\"device\":\"bedroom_lights\",\"property\":\"power\",\"value\":\"off\"},{\"device\":\"kitchen_lights\",\"property\":\"power\",\"value\":\"off\"},{\"device\":\"bathroom_lights\",\"property\":\"power\",\"value\":\"off\"},{\"device\":\"hallway_lights\",\"property\":\"power\",\"value\":\"off\"}],\"missing\":null,\"question\":null}",
+        "parsed": {
+          "status": "complete",
+          "actions": [
+            {
+              "device": "living_room_lights",
+              "property": "power",
+              "value": "off"
+            },
+            {
+              "device": "bedroom_lights",
+              "property": "power",
+              "value": "off"
+            },
+            {
+              "device": "kitchen_lights",
+              "property": "power",
+              "value": "off"
+            },
+            {
+              "device": "bathroom_lights",
+              "property": "power",
+              "value": "off"
+            },
+            {
+              "device": "hallway_lights",
+              "property": "power",
+              "value": "off"
+            }
+          ],
+          "missing": null,
+          "question": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 5.54
+      },
+      "outputs_match": false
+    },
+    {
+      "category": "device_commands",
+      "user_input": "Unlock the front door",
+      "condensed": {
+        "raw": "{\"status\":\"needs_confirmation\",\"actions\":[{\"device\":\"front_door_lock\",\"property\":\"state\",\"value\":\"unlock\"}],\"missing\":null,\"question\":\"Are you sure you want to unlock the front door?\",\"scene\":null}",
+        "parsed": {
+          "status": "needs_confirmation",
+          "actions": [
+            {
+              "device": "front_door_lock",
+              "property": "state",
+              "value": "unlock"
+            }
+          ],
+          "missing": null,
+          "question": "Are you sure you want to unlock the front door?",
+          "scene": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 2.16
+      },
+      "production": {
+        "raw": "{\"status\":\"complete\",\"actions\":[{\"device\":\"front_door_lock\",\"property\":\"state\",\"value\":\"unlock\"}],\"missing\":null,\"question\":null}",
+        "parsed": {
+          "status": "complete",
+          "actions": [
+            {
+              "device": "front_door_lock",
+              "property": "state",
+              "value": "unlock"
+            }
+          ],
+          "missing": null,
+          "question": null
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 4.28
+      },
+      "outputs_match": false
+    },
+    {
+      "category": "conversation",
+      "user_input": "Hello Ora",
+      "condensed": {
+        "raw": "{\"say\":\"Hello! How can I help you today?\",\"question\":null,\"continue_conversation\":true,\"cancelled\":false}",
+        "parsed": {
+          "say": "Hello! How can I help you today?",
+          "question": null,
+          "continue_conversation": true,
+          "cancelled": false
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 1.06
+      },
+      "production": {
+        "raw": "Hello! How can I help you today?",
+        "parsed": null,
+        "json_valid": false,
+        "correct_category": false,
+        "time_s": 1.72
+      },
+      "outputs_match": false
+    },
+    {
+      "category": "conversation",
+      "user_input": "What's the capital of France?",
+      "condensed": {
+        "raw": "{\"say\":\"Paris.\",\"question\":null,\"continue_conversation\":false,\"cancelled\":false}",
+        "parsed": {
+          "say": "Paris.",
+          "question": null,
+          "continue_conversation": false,
+          "cancelled": false
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 0.95
+      },
+      "production": {
+        "raw": "{ \"say\":\"Paris is the capital of France.\",\"question\":null,\"continue_conversation\":false,\"cancelled\":false}",
+        "parsed": {
+          "say": "Paris is the capital of France.",
+          "question": null,
+          "continue_conversation": false,
+          "cancelled": false
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 2.16
+      },
+      "outputs_match": true
+    },
+    {
+      "category": "conversation",
+      "user_input": "Tell me a joke",
+      "condensed": {
+        "raw": "{\"say\":\"Why don't scientists trust atoms? Because they make up everything.\",\"question\":null,\"continue_conversation\":false,\"cancelled\":false}",
+        "parsed": {
+          "say": "Why don't scientists trust atoms? Because they make up everything.",
+          "question": null,
+          "continue_conversation": false,
+          "cancelled": false
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 1.16
+      },
+      "production": {
+        "raw": "{\"say\":\"Why don't scientists trust atoms? Because they make up everything.\",\"question\":null,\"continue_conversation\":false,\"cancelled\":false}",
+        "parsed": {
+          "say": "Why don't scientists trust atoms? Because they make up everything.",
+          "question": null,
+          "continue_conversation": false,
+          "cancelled": false
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 2.24
+      },
+      "outputs_match": true
+    },
+    {
+      "category": "conversation",
+      "user_input": "Thanks, bye!",
+      "condensed": {
+        "raw": "{\"say\":\"Goodbye! Have a great day.\",\"question\":null,\"continue_conversation\":false,\"cancelled\":false}",
+        "parsed": {
+          "say": "Goodbye! Have a great day.",
+          "question": null,
+          "continue_conversation": false,
+          "cancelled": false
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 1.02
+      },
+      "production": {
+        "raw": "{\"say\":\"Goodbye!\",\"question\":null,\"continue_conversation\":false,\"cancelled\":false}",
+        "parsed": {
+          "say": "Goodbye!",
+          "question": null,
+          "continue_conversation": false,
+          "cancelled": false
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 2.02
+      },
+      "outputs_match": true
+    },
+    {
+      "category": "conversation",
+      "user_input": "Stop",
+      "condensed": {
+        "raw": "{\"say\":\"\",\"question\":null,\"continue_conversation\":false,\"cancelled\":true}",
+        "parsed": {
+          "say": "",
+          "question": null,
+          "continue_conversation": false,
+          "cancelled": true
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 0.86
+      },
+      "production": {
+        "raw": "{\"say\":\"\",\"question\":null,\"continue_conversation\":false,\"cancelled\":true}",
+        "parsed": {
+          "say": "",
+          "question": null,
+          "continue_conversation": false,
+          "cancelled": true
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 1.99
+      },
+      "outputs_match": true
+    },
+    {
+      "category": "conversation",
+      "user_input": "Never mind",
+      "condensed": {
+        "raw": "{\"say\":\"\",\"question\":null,\"continue_conversation\":false,\"cancelled\":true}",
+        "parsed": {
+          "say": "",
+          "question": null,
+          "continue_conversation": false,
+          "cancelled": true
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 0.9
+      },
+      "production": {
+        "raw": "{\"say\":\"\",\"question\":null,\"continue_conversation\":false,\"cancelled\":true}",
+        "parsed": {
+          "say": "",
+          "question": null,
+          "continue_conversation": false,
+          "cancelled": true
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 1.94
+      },
+      "outputs_match": true
+    },
+    {
+      "category": "conversation",
+      "user_input": "How does a car engine work?",
+      "condensed": {
+        "raw": "{\"say\":\"A car engine converts fuel into motion through internal combustion, where small explosions move pistons to turn the crankshaft.\",\"question\":\"Should we discuss electric motors too?\",\"continue_conversation\":true,\"cancelled\":false}",
+        "parsed": {
+          "say": "A car engine converts fuel into motion through internal combustion, where small explosions move pistons to turn the crankshaft.",
+          "question": "Should we discuss electric motors too?",
+          "continue_conversation": true,
+          "cancelled": false
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 1.46
+      },
+      "production": {
+        "raw": "{\"say\":\"A car engine converts fuel into motion through internal combustion, where small explosions move pistons to turn the crankshaft.\",\"question\":null,\"continue_conversation\":false,\"cancelled\":false}",
+        "parsed": {
+          "say": "A car engine converts fuel into motion through internal combustion, where small explosions move pistons to turn the crankshaft.",
+          "question": null,
+          "continue_conversation": false,
+          "cancelled": false
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 2.4
+      },
+      "outputs_match": false
+    },
+    {
+      "category": "conversation",
+      "user_input": "What's your name?",
+      "condensed": {
+        "raw": "{\"say\":\"I'm Ora, your personal assistant.\",\"question\":\"What can I do for you?\",\"continue_conversation\":true,\"cancelled\":false}",
+        "parsed": {
+          "say": "I'm Ora, your personal assistant.",
+          "question": "What can I do for you?",
+          "continue_conversation": true,
+          "cancelled": false
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 1.15
+      },
+      "production": {
+        "raw": "I'm Ora, your personal assistant. What can I do for you?",
+        "parsed": null,
+        "json_valid": false,
+        "correct_category": false,
+        "time_s": 1.89
+      },
+      "outputs_match": false
+    },
+    {
+      "category": "conversation",
+      "user_input": "I'm bored",
+      "condensed": {
+        "raw": "{\"say\":\"Did you know that octopuses have three hearts and blue blood?\",\"question\":\"Do you want a joke instead?\",\"continue_conversation\":true,\"cancelled\":false}",
+        "parsed": {
+          "say": "Did you know that octopuses have three hearts and blue blood?",
+          "question": "Do you want a joke instead?",
+          "continue_conversation": true,
+          "cancelled": false
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 1.32
+      },
+      "production": {
+        "raw": "I can help you find something to do. Would you like a joke, a fun fact, or a riddle?",
+        "parsed": null,
+        "json_valid": false,
+        "correct_category": false,
+        "time_s": 2.09
+      },
+      "outputs_match": false
+    },
+    {
+      "category": "conversation",
+      "user_input": "No thanks",
+      "condensed": {
+        "raw": "{\"say\":\"Okay, sounds good.\",\"question\":null,\"continue_conversation\":false,\"cancelled\":false}",
+        "parsed": {
+          "say": "Okay, sounds good.",
+          "question": null,
+          "continue_conversation": false,
+          "cancelled": false
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 0.97
+      },
+      "production": {
+        "raw": "{\"say\":\"Alright!\",\"question\":null,\"continue_conversation\":false,\"cancelled\":false}",
+        "parsed": {
+          "say": "Alright!",
+          "question": null,
+          "continue_conversation": false,
+          "cancelled": false
+        },
+        "json_valid": true,
+        "correct_category": true,
+        "time_s": 2.0
+      },
+      "outputs_match": true
+    }
+  ]
+}

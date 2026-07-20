@@ -1,0 +1,5989 @@
+{
+  "total": 438,
+  "avg_weighted_score": 0.83,
+  "by_category": {
+    "conversation": {
+      "count": 144,
+      "avg_score": 0.6961,
+      "perfect_score_count": 23,
+      "field_averages": {
+        "say": 0.5472,
+        "question": 0.736,
+        "continue_conversation": 0.8201,
+        "cancelled": 1.0
+      }
+    },
+    "tool_calls": {
+      "count": 184,
+      "avg_score": 0.9022,
+      "perfect_score_count": 125,
+      "field_averages": {
+        "status": 0.8967,
+        "tool": 0.9457,
+        "params": 0.8543,
+        "missing": 0.9179,
+        "question": 0.89,
+        "speak": 0.9371,
+        "options": 0.9783
+      }
+    },
+    "device_commands": {
+      "count": 110,
+      "avg_score": 0.8844,
+      "perfect_score_count": 78,
+      "field_averages": {
+        "status": 0.8545,
+        "actions": 0.854,
+        "missing": 0.8909,
+        "question": 0.8743,
+        "scene": 0.9909
+      }
+    }
+  },
+  "score_distribution": {
+    "0.0-0.1": 7,
+    "0.1-0.2": 4,
+    "0.2-0.3": 6,
+    "0.3-0.4": 21,
+    "0.4-0.5": 13,
+    "0.5-0.6": 24,
+    "0.6-0.7": 41,
+    "0.7-0.8": 33,
+    "0.8-0.9": 21,
+    "0.9-1.0": 268
+  },
+  "comparison_with_exact_match": {
+    "total": 438,
+    "exact_match_count": 220,
+    "exact_match_rate": 0.5023,
+    "weighted_ge_0.8_count": 289,
+    "weighted_ge_0.8_rate": 0.6598,
+    "gain_from_weighted": 69
+  },
+  "per_example": [
+    {
+      "index": 0,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.8561,
+      "field_scores": {
+        "say": 0.6402,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 1,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.9725,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 0.9083,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 2,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.7677,
+      "field_scores": {
+        "say": 0.4192,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 3,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.749,
+      "field_scores": {
+        "say": 0.3725,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 4,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.8507,
+      "field_scores": {
+        "say": 1.0,
+        "question": 0.2533,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 5,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.8214,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 0.6429,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 6,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.3936,
+      "field_scores": {
+        "say": 0.6089,
+        "question": 0.0,
+        "continue_conversation": 0.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 7,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.9587,
+      "field_scores": {
+        "say": 1.0,
+        "question": 0.7935,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 8,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.575,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 0.15,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 9,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.8571,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 0.7143,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 10,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 11,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 12,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 13,
+      "category": "conversation",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "say": 1.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 14,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 15,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.7955,
+      "field_scores": {
+        "say": 0.8406,
+        "question": 0.2962,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 16,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 17,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.4,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 0.0,
+        "missing": 0.0,
+        "question": 0.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 18,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 19,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 20,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.9875,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 0.9583,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 21,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 22,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 23,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 24,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6,
+      "field_scores": {
+        "say": 0.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 25,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 26,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.9503,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 0.005,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 27,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.7,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 0.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 28,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 29,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 30,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.4388,
+      "field_scores": {
+        "say": 0.722,
+        "question": 0.0,
+        "continue_conversation": 0.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 31,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.9939,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 0.8788,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 32,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 33,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 34,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6267,
+      "field_scores": {
+        "say": 0.5667,
+        "question": 0.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 35,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.7229,
+      "field_scores": {
+        "say": 0.3072,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 36,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 37,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 38,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.7,
+      "field_scores": {
+        "status": 0.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 0.0,
+        "question": 0.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 39,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 40,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 41,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 42,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 43,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 44,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 45,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.9804,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 0.609,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 46,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.7236,
+      "field_scores": {
+        "say": 0.3091,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 47,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 48,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 49,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6769,
+      "field_scores": {
+        "say": 0.1922,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 50,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 51,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 52,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6,
+      "field_scores": {
+        "say": 0.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 53,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6,
+      "field_scores": {
+        "say": 0.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 54,
+      "category": "conversation",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "say": 1.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 55,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 56,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.0,
+      "field_scores": {}
+    },
+    {
+      "index": 57,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 58,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 59,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 60,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 61,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 62,
+      "category": "conversation",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "say": 1.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 63,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 64,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.569,
+      "field_scores": {
+        "say": 0.1861,
+        "question": 0.4725,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 65,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.55,
+      "field_scores": {
+        "say": 1.0,
+        "question": 0.0,
+        "continue_conversation": 0.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 66,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.8113,
+      "field_scores": {
+        "say": 0.5281,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 67,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 68,
+      "category": "conversation",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "say": 1.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 69,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.4125,
+      "field_scores": {
+        "status": 0.0,
+        "actions": 0.225,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 70,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6368,
+      "field_scores": {
+        "say": 0.717,
+        "question": 1.0,
+        "continue_conversation": 0.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 71,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.6325,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 0.0,
+        "missing": 0.3,
+        "question": 0.3508,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 72,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 73,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6,
+      "field_scores": {
+        "say": 0.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 74,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.3,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 0.0,
+        "params": 0.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 75,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6802,
+      "field_scores": {
+        "say": 0.2005,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 76,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 77,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 78,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 79,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.525,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 0.15,
+        "missing": 0.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 80,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.5367,
+      "field_scores": {
+        "say": 0.9667,
+        "question": 0.0,
+        "continue_conversation": 0.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 81,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 82,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 83,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.7198,
+      "field_scores": {
+        "say": 0.2995,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 84,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.4924,
+      "field_scores": {
+        "say": 0.856,
+        "question": 0.0,
+        "continue_conversation": 0.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 85,
+      "category": "conversation",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "say": 1.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 86,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 87,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 88,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 89,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.85,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 0.5,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 90,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 91,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.2736,
+      "field_scores": {
+        "say": 0.3091,
+        "question": 0.0,
+        "continue_conversation": 0.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 92,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.403,
+      "field_scores": {
+        "say": 0.004,
+        "question": 0.0071,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 93,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 94,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 95,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 96,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 97,
+      "category": "conversation",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "say": 1.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 98,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 99,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.7435,
+      "field_scores": {
+        "say": 0.3587,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 100,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 101,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 102,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 103,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 104,
+      "category": "conversation",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "say": 1.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 105,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.4,
+      "field_scores": {
+        "status": 0.0,
+        "tool": 1.0,
+        "params": 0.0,
+        "missing": 0.0,
+        "question": 0.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 106,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 107,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.15,
+      "field_scores": {
+        "status": 0.0,
+        "tool": 0.0,
+        "params": 0.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 0.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 108,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 109,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.647,
+      "field_scores": {
+        "say": 0.1175,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 110,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 111,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 112,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 113,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.7894,
+      "field_scores": {
+        "say": 0.4736,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 114,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.752,
+      "field_scores": {
+        "say": 0.38,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 115,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 116,
+      "category": "conversation",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "say": 1.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 117,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.5,
+      "field_scores": {
+        "status": 0.0,
+        "actions": 0.6,
+        "missing": 0.0,
+        "question": 0.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 118,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.9643,
+      "field_scores": {
+        "say": 0.9107,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 119,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.15,
+      "field_scores": {
+        "status": 0.0,
+        "tool": 0.0,
+        "params": 0.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 0.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 120,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 121,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.9881,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 0.7629,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 122,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 123,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.55,
+      "field_scores": {
+        "say": 1.0,
+        "question": 0.0,
+        "continue_conversation": 0.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 124,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 125,
+      "category": "conversation",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "say": 1.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 126,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 127,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 128,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.8542,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 0.7083,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 129,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.3,
+      "field_scores": {
+        "status": 0.0,
+        "tool": 0.0,
+        "params": 1.0,
+        "missing": 0.0,
+        "question": 0.0,
+        "speak": 1.0,
+        "options": 0.0
+      }
+    },
+    {
+      "index": 130,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 131,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.5427,
+      "field_scores": {
+        "status": 0.0,
+        "actions": 0.65,
+        "missing": 0.0,
+        "question": 0.3533,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 132,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 133,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.8,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 0.0
+      }
+    },
+    {
+      "index": 134,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 135,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6,
+      "field_scores": {
+        "say": 0.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 136,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 137,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 138,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 139,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 140,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.3153,
+      "field_scores": {
+        "say": 0.4131,
+        "question": 0.0,
+        "continue_conversation": 0.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 141,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.4734,
+      "field_scores": {
+        "say": 0.8086,
+        "question": 0.0,
+        "continue_conversation": 0.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 142,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.5264,
+      "field_scores": {
+        "say": 0.157,
+        "question": 0.3181,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 143,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 144,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 145,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.4472,
+      "field_scores": {
+        "say": 0.0,
+        "question": 0.2361,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 146,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 147,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 148,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.0,
+      "field_scores": {}
+    },
+    {
+      "index": 149,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 150,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6872,
+      "field_scores": {
+        "say": 0.2179,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 151,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 152,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 153,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 154,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.6,
+      "field_scores": {
+        "status": 0.0,
+        "actions": 0.8,
+        "missing": 0.0,
+        "question": 0.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 155,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.7433,
+      "field_scores": {
+        "say": 0.3583,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 156,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.7942,
+      "field_scores": {
+        "say": 0.4856,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 157,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.7799,
+      "field_scores": {
+        "say": 0.9497,
+        "question": 0.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 158,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 159,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 160,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 161,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 162,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 163,
+      "category": "conversation",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "say": 1.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 164,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 165,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 166,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 167,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 168,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 169,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.9363,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 0.7875,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 170,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 171,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 172,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 173,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 174,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 175,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.7892,
+      "field_scores": {
+        "status": 0.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 0.7833,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 176,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.9612,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 0.2248,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 177,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 178,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 179,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.395,
+      "field_scores": {
+        "say": 0.6125,
+        "question": 0.0,
+        "continue_conversation": 0.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 180,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6842,
+      "field_scores": {
+        "say": 0.2105,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 181,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.7911,
+      "field_scores": {
+        "say": 0.5819,
+        "question": 0.7914,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 182,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 183,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 184,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 185,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.3333,
+      "field_scores": {
+        "say": 0.4583,
+        "question": 0.0,
+        "continue_conversation": 0.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 186,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.4,
+      "field_scores": {
+        "status": 0.0,
+        "tool": 1.0,
+        "params": 0.0,
+        "missing": 1.0,
+        "question": 0.0,
+        "speak": 1.0,
+        "options": 0.0
+      }
+    },
+    {
+      "index": 187,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 188,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 189,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6779,
+      "field_scores": {
+        "say": 0.1946,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 190,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 191,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 192,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.7739,
+      "field_scores": {
+        "say": 0.4348,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 193,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 194,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.7811,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 0.3,
+        "missing": 1.0,
+        "question": 0.8224,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 195,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6958,
+      "field_scores": {
+        "say": 0.2394,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 196,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.8556,
+      "field_scores": {
+        "say": 0.6391,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 197,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 198,
+      "category": "conversation",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "say": 1.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 199,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6679,
+      "field_scores": {
+        "say": 0.1698,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 200,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 201,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.8076,
+      "field_scores": {
+        "say": 0.519,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 202,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.3,
+      "field_scores": {
+        "status": 0.0,
+        "actions": 0.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 203,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 204,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6019,
+      "field_scores": {
+        "say": 0.0047,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 205,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 206,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.6325,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 0.0,
+        "missing": 0.3,
+        "question": 0.3508,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 207,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 208,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 209,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.8425,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 0.475,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 210,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.93,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 0.7667,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 211,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 212,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 213,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.458,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 0.0,
+        "missing": 1.0,
+        "question": 0.1606,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 214,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.4,
+      "field_scores": {
+        "status": 0.0,
+        "tool": 1.0,
+        "params": 0.0,
+        "missing": 0.0,
+        "question": 0.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 215,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 216,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.95,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 0.9,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 217,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.55,
+      "field_scores": {
+        "say": 1.0,
+        "question": 0.0,
+        "continue_conversation": 0.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 218,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.675,
+      "field_scores": {
+        "status": 0.0,
+        "actions": 0.75,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 219,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.354,
+      "field_scores": {
+        "say": 0.51,
+        "question": 0.0,
+        "continue_conversation": 0.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 220,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 221,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.563,
+      "field_scores": {
+        "say": 0.1337,
+        "question": 0.5476,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 222,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6968,
+      "field_scores": {
+        "say": 0.242,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 223,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 224,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.0,
+      "field_scores": {}
+    },
+    {
+      "index": 225,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 226,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 227,
+      "category": "conversation",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "say": 1.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 228,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.7049,
+      "field_scores": {
+        "say": 0.2622,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 229,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6316,
+      "field_scores": {
+        "say": 0.079,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 230,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.9804,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 0.609,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 231,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.9972,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 0.9448,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 232,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.7,
+      "field_scores": {
+        "status": 0.0,
+        "actions": 1.0,
+        "missing": 0.0,
+        "question": 0.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 233,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.866,
+      "field_scores": {
+        "say": 0.665,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 234,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.65,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 0.3,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 235,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.4854,
+      "field_scores": {
+        "say": 0.0408,
+        "question": 0.3455,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 236,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.6325,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 0.0,
+        "missing": 0.3,
+        "question": 0.3508,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 237,
+      "category": "conversation",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "say": 1.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 238,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 239,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.0,
+      "field_scores": {}
+    },
+    {
+      "index": 240,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.2,
+      "field_scores": {
+        "status": 0.0,
+        "actions": 0.0,
+        "missing": 0.0,
+        "question": 0.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 241,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 242,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 243,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 244,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 245,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.9848,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 0.6968,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 246,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 247,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 248,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.15,
+      "field_scores": {
+        "say": 0.0,
+        "question": 0.0,
+        "continue_conversation": 0.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 249,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 250,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.8267,
+      "field_scores": {
+        "say": 0.5668,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 251,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 252,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 253,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6,
+      "field_scores": {
+        "say": 0.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 254,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6894,
+      "field_scores": {
+        "say": 0.2235,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 255,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 256,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 257,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6064,
+      "field_scores": {
+        "say": 0.5114,
+        "question": 0.0091,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 258,
+      "category": "conversation",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "say": 1.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 259,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 260,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.5161,
+      "field_scores": {
+        "say": 0.4151,
+        "question": 1.0,
+        "continue_conversation": 0.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 261,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "say": 1.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 262,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.8985,
+      "field_scores": {
+        "say": 0.7463,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 263,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.9236,
+      "field_scores": {
+        "say": 0.809,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 264,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 265,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.05,
+      "field_scores": {
+        "status": 0.0,
+        "tool": 0.0,
+        "params": 0.0,
+        "missing": 0.0,
+        "question": 0.0,
+        "speak": 0.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 266,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 267,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.9855,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 0.71,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 268,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 269,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.9037,
+      "field_scores": {
+        "say": 0.7592,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 270,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6453,
+      "field_scores": {
+        "say": 0.5376,
+        "question": 0.1512,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 271,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 272,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6,
+      "field_scores": {
+        "say": 0.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 273,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 274,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6085,
+      "field_scores": {
+        "say": 0.0213,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 275,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 276,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.9946,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 0.8921,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 277,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.6923,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 0.0,
+        "missing": 1.0,
+        "question": 0.8464,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 278,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.8225,
+      "field_scores": {
+        "say": 0.5563,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 279,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.4999,
+      "field_scores": {
+        "say": 0.8748,
+        "question": 0.0,
+        "continue_conversation": 0.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 280,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.9946,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 0.8921,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 281,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.8822,
+      "field_scores": {
+        "say": 0.7056,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 282,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.53,
+      "field_scores": {
+        "status": 0.0,
+        "tool": 1.0,
+        "params": 0.4333,
+        "missing": 1.0,
+        "question": 0.0,
+        "speak": 1.0,
+        "options": 0.0
+      }
+    },
+    {
+      "index": 283,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 284,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 285,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.9235,
+      "field_scores": {
+        "say": 0.8089,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 286,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 287,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.9304,
+      "field_scores": {
+        "say": 0.826,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 288,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.449,
+      "field_scores": {
+        "say": 0.0,
+        "question": 0.245,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 289,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.4,
+      "field_scores": {
+        "status": 0.0,
+        "tool": 1.0,
+        "params": 0.0,
+        "missing": 0.0,
+        "question": 0.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 290,
+      "category": "conversation",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "say": 1.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 291,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 292,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.705,
+      "field_scores": {
+        "say": 0.7625,
+        "question": 0.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 293,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 294,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.55,
+      "field_scores": {
+        "say": 1.0,
+        "question": 0.0,
+        "continue_conversation": 0.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 295,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 296,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 297,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.3828,
+      "field_scores": {
+        "say": 0.082,
+        "question": 1.0,
+        "continue_conversation": 0.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 298,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 299,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 300,
+      "category": "conversation",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "say": 1.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 301,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 302,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.75,
+      "field_scores": {
+        "status": 0.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 0.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 303,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.4457,
+      "field_scores": {
+        "say": 0.1106,
+        "question": 0.0071,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 304,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.7,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 0.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 305,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 306,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.9167,
+      "field_scores": {
+        "say": 0.7917,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 307,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.2,
+      "field_scores": {
+        "status": 0.0,
+        "actions": 0.0,
+        "missing": 0.0,
+        "question": 0.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 308,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.8755,
+      "field_scores": {
+        "say": 0.6887,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 309,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.4,
+      "field_scores": {
+        "status": 0.0,
+        "tool": 1.0,
+        "params": 0.0,
+        "missing": 0.0,
+        "question": 0.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 310,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.85,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 0.5,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 311,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 312,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 313,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.9802,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 0.6046,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 314,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.713,
+      "field_scores": {
+        "say": 0.2826,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 315,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.75,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 0.5,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 316,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6951,
+      "field_scores": {
+        "say": 0.2379,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 317,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.75,
+      "field_scores": {
+        "status": 0.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 0.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 318,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 319,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 320,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 321,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 322,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.4,
+      "field_scores": {
+        "status": 0.0,
+        "tool": 1.0,
+        "params": 0.0,
+        "missing": 0.0,
+        "question": 0.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 323,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.9098,
+      "field_scores": {
+        "say": 0.7744,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 324,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 325,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 326,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.8123,
+      "field_scores": {
+        "say": 0.5308,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 327,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 328,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.9992,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 0.9833,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 329,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 330,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.7047,
+      "field_scores": {
+        "say": 0.7617,
+        "question": 0.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 331,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6814,
+      "field_scores": {
+        "say": 0.2036,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 332,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6,
+      "field_scores": {
+        "say": 0.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 333,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.3,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 0.0,
+        "params": 1.0,
+        "missing": 0.0,
+        "question": 1.0,
+        "speak": 0.154,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 334,
+      "category": "conversation",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "say": 1.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 335,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.86,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 0.5333,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 336,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.989,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 0.7794,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 337,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 338,
+      "category": "conversation",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "say": 1.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 339,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.9215,
+      "field_scores": {
+        "say": 0.8036,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 340,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 341,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 342,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 343,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.3,
+      "field_scores": {
+        "status": 0.0,
+        "tool": 0.0,
+        "params": 1.0,
+        "missing": 0.0,
+        "question": 0.0,
+        "speak": 0.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 344,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 345,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.2,
+      "field_scores": {
+        "status": 0.0,
+        "actions": 0.0,
+        "missing": 0.0,
+        "question": 0.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 346,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.7237,
+      "field_scores": {
+        "say": 0.3094,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 347,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.5498,
+      "field_scores": {
+        "say": 0.1383,
+        "question": 0.4722,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 348,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 349,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.9972,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 0.9448,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 350,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.9783,
+      "field_scores": {
+        "say": 0.9459,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 351,
+      "category": "conversation",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "say": 1.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 352,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 353,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 354,
+      "category": "conversation",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "say": 1.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 355,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.9943,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 0.887,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 356,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 357,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.2857,
+      "field_scores": {
+        "status": 0.0,
+        "actions": 0.1714,
+        "missing": 0.0,
+        "question": 0.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 358,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.4,
+      "field_scores": {
+        "status": 0.0,
+        "tool": 1.0,
+        "params": 0.0,
+        "missing": 0.0,
+        "question": 0.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 359,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 360,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 361,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.4,
+      "field_scores": {
+        "status": 0.0,
+        "tool": 1.0,
+        "params": 0.0,
+        "missing": 1.0,
+        "question": 0.0,
+        "speak": 1.0,
+        "options": 0.0
+      }
+    },
+    {
+      "index": 362,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 363,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 364,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.9825,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 0.6498,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 365,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.05,
+      "field_scores": {
+        "status": 0.0,
+        "tool": 0.0,
+        "params": 0.0,
+        "missing": 0.0,
+        "question": 0.0,
+        "speak": 0.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 366,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.8782,
+      "field_scores": {
+        "say": 0.6954,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 367,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.55,
+      "field_scores": {
+        "say": 1.0,
+        "question": 0.0,
+        "continue_conversation": 0.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 368,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.55,
+      "field_scores": {
+        "say": 1.0,
+        "question": 0.0,
+        "continue_conversation": 0.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 369,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.9752,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 0.5042,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 370,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 371,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.9485,
+      "field_scores": {
+        "say": 0.8713,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 372,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 373,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 374,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.0,
+      "field_scores": {}
+    },
+    {
+      "index": 375,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.7,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 0.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 376,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.3,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 0.0,
+        "params": 0.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 377,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 378,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 379,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6946,
+      "field_scores": {
+        "say": 0.2365,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 380,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.93,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 0.7667,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 381,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.9909,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 0.819,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 382,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 383,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.55,
+      "field_scores": {
+        "say": 1.0,
+        "question": 0.0,
+        "continue_conversation": 0.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 384,
+      "category": "conversation",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "say": 1.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 385,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.15,
+      "field_scores": {
+        "status": 0.0,
+        "tool": 0.0,
+        "params": 0.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 0.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 386,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.9,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 0.8,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 387,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.9881,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 0.7629,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 388,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.711,
+      "field_scores": {
+        "say": 0.2775,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 389,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 390,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.9625,
+      "field_scores": {
+        "say": 0.9061,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 391,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 392,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 393,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 394,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.55,
+      "field_scores": {
+        "say": 1.0,
+        "question": 0.0,
+        "continue_conversation": 0.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 395,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 396,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.9766,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 0.5317,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 397,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 398,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 399,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 400,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.75,
+      "field_scores": {
+        "status": 0.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 0.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 401,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 402,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 403,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 404,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 405,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.54,
+      "field_scores": {
+        "say": 0.975,
+        "question": 0.0,
+        "continue_conversation": 0.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 406,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.93,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 0.7667,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 407,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 408,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.7808,
+      "field_scores": {
+        "say": 0.4521,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 409,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.5903,
+      "field_scores": {
+        "say": 0.1347,
+        "question": 0.6821,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 410,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 411,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.5318,
+      "field_scores": {
+        "say": 0.0623,
+        "question": 0.5345,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 412,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 413,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 414,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 415,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.25,
+      "field_scores": {
+        "status": 0.0,
+        "actions": 0.0,
+        "missing": 1.0,
+        "question": 0.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 416,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 417,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6604,
+      "field_scores": {
+        "say": 0.151,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 418,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.9598,
+      "field_scores": {
+        "say": 0.8996,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 419,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 420,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 421,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 422,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.9749,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 0.4976,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 423,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 424,
+      "category": "device_commands",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 425,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6,
+      "field_scores": {
+        "say": 0.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 426,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6271,
+      "field_scores": {
+        "say": 0.0678,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 427,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 428,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.4039,
+      "field_scores": {
+        "say": 0.1347,
+        "question": 1.0,
+        "continue_conversation": 0.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 429,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.35,
+      "field_scores": {
+        "status": 0.0,
+        "actions": 0.3,
+        "missing": 0.0,
+        "question": 0.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 430,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6275,
+      "field_scores": {
+        "say": 0.0688,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 431,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.7,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 0.5,
+        "missing": 0.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 432,
+      "category": "device_commands",
+      "exact_match": false,
+      "weighted_score": 0.54,
+      "field_scores": {
+        "status": 1.0,
+        "actions": 0.08,
+        "missing": 1.0,
+        "question": 1.0,
+        "scene": 1.0
+      }
+    },
+    {
+      "index": 433,
+      "category": "tool_calls",
+      "exact_match": false,
+      "weighted_score": 0.55,
+      "field_scores": {
+        "status": 0.0,
+        "tool": 1.0,
+        "params": 0.5,
+        "missing": 0.0,
+        "question": 0.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 434,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.6754,
+      "field_scores": {
+        "say": 0.1885,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 435,
+      "category": "tool_calls",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "status": 1.0,
+        "tool": 1.0,
+        "params": 1.0,
+        "missing": 1.0,
+        "question": 1.0,
+        "speak": 1.0,
+        "options": 1.0
+      }
+    },
+    {
+      "index": 436,
+      "category": "conversation",
+      "exact_match": false,
+      "weighted_score": 0.621,
+      "field_scores": {
+        "say": 0.4844,
+        "question": 0.1362,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    },
+    {
+      "index": 437,
+      "category": "conversation",
+      "exact_match": true,
+      "weighted_score": 1.0,
+      "field_scores": {
+        "say": 1.0,
+        "question": 1.0,
+        "continue_conversation": 1.0,
+        "cancelled": 1.0
+      }
+    }
+  ],
+  "judge_correlation": {
+    "n": 398,
+    "agreement_matrix": {
+      "weighted_pass_judge_pass": 227,
+      "weighted_pass_judge_fail": 39,
+      "weighted_fail_judge_pass": 109,
+      "weighted_fail_judge_fail": 23
+    },
+    "agreement_rate": 0.6281,
+    "pearson_r": -0.0045,
+    "spearman_rho": -0.0804,
+    "by_category": {
+      "conversation": {
+        "n": 131,
+        "agreement_rate": 0.4198,
+        "pearson_r": 0.1069
+      },
+      "tool_calls": {
+        "n": 171,
+        "agreement_rate": 0.7427,
+        "pearson_r": -0.0439
+      },
+      "device_commands": {
+        "n": 96,
+        "agreement_rate": 0.7083,
+        "pearson_r": 0.0071
+      }
+    },
+    "avg_weighted_score": 0.8313,
+    "avg_judge_score_normalized": 0.8108
+  }
+}
